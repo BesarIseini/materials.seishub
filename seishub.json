@@ -1,0 +1,4322 @@
+{
+ "quizzes": {
+  "aok-branch-prediction": {
+   "title": "Branch prediction",
+   "course": "AOK",
+   "topic": "pipelining"
+  },
+  "aok-cache": {
+   "title": "Cache memory",
+   "course": "AOK",
+   "topic": "cache"
+  },
+  "aok-datapath": {
+   "title": "Single-cycle datapath",
+   "course": "AOK",
+   "topic": "datapath"
+  },
+  "aok-exam-1": {
+   "title": "Exam, June 2024",
+   "course": "AOK",
+   "topic": "past-exams"
+  },
+  "aok-exam-2": {
+   "title": "Exam 2025, variant A",
+   "course": "AOK",
+   "topic": "past-exams"
+  },
+  "aok-exam-3": {
+   "title": "Exam 2025, variant B",
+   "course": "AOK",
+   "topic": "past-exams"
+  },
+  "aok-floating-point": {
+   "title": "IEEE 754 floating point",
+   "course": "AOK",
+   "topic": "floating-point"
+  },
+  "aok-integers": {
+   "title": "SM, DC and RC numbers",
+   "course": "AOK",
+   "topic": "integers"
+  },
+  "aok-lab-1": {
+   "title": "Labs 2024: MIPS programs",
+   "course": "AOK",
+   "topic": "past-labs"
+  },
+  "aok-logic-circuits": {
+   "title": "Logic circuits",
+   "course": "AOK",
+   "topic": "logic"
+  },
+  "aok-mips-basics": {
+   "title": "MIPS instructions",
+   "course": "AOK",
+   "topic": "mips"
+  },
+  "aok-mips-memory": {
+   "title": "Big-endian loads and stores",
+   "course": "AOK",
+   "topic": "mips"
+  },
+  "aok-mips-programs": {
+   "title": "MIPS programs",
+   "course": "AOK",
+   "topic": "mips"
+  },
+  "aok-past-exam-2020-06": {
+   "title": "Exam, June 2020",
+   "course": "AOK",
+   "topic": "past-exams"
+  },
+  "aok-past-exam-2021-1": {
+   "title": "Exam 2021 (I)",
+   "course": "AOK",
+   "topic": "past-exams"
+  },
+  "aok-past-exam-2021-2": {
+   "title": "Exam 2021 (II)",
+   "course": "AOK",
+   "topic": "past-exams"
+  },
+  "aok-past-exam-2022": {
+   "title": "Exam 2022",
+   "course": "AOK",
+   "topic": "past-exams"
+  },
+  "aok-past-labs-2022": {
+   "title": "Labs 2022: circuits and caches",
+   "course": "AOK",
+   "topic": "past-labs"
+  },
+  "aok-past-labs-2024": {
+   "title": "Labs 2024: numbers, circuits, memory and prediction",
+   "course": "AOK",
+   "topic": "past-labs"
+  },
+  "aok-past-midterm-1-2020": {
+   "title": "Midterm 1, 2020",
+   "course": "AOK",
+   "topic": "past-midterm-1"
+  },
+  "aok-past-midterm-1-2022": {
+   "title": "Midterm 1, 2022",
+   "course": "AOK",
+   "topic": "past-midterm-1"
+  },
+  "aok-past-midterm-2-2020": {
+   "title": "Midterm 2, 2020",
+   "course": "AOK",
+   "topic": "past-midterm-2"
+  },
+  "aok-past-midterm-2-2021": {
+   "title": "Midterm 2, 2021",
+   "course": "AOK",
+   "topic": "past-midterm-2"
+  },
+  "aok-past-midterm-2-2022": {
+   "title": "Midterm 2, 2022",
+   "course": "AOK",
+   "topic": "past-midterm-2"
+  },
+  "aok-past-midterm-2-2024": {
+   "title": "Midterm 2, 2024",
+   "course": "AOK",
+   "topic": "past-midterm-2"
+  },
+  "aok-performance": {
+   "title": "Performance and power",
+   "course": "AOK",
+   "topic": "performance"
+  },
+  "aok-pipelining": {
+   "title": "Pipelining and hazards",
+   "course": "AOK",
+   "topic": "pipelining"
+  },
+  "aok-virtual-memory": {
+   "title": "Virtual memory",
+   "course": "AOK",
+   "topic": "virtual-memory"
+  },
+  "aps-exercises-arrays-lists-a": {
+   "title": "APS – Exercises: Arrays and linked lists (set A)",
+   "course": "APS",
+   "topic": "arrays-lists"
+  },
+  "aps-exercises-arrays-lists-b": {
+   "title": "APS – Exercises: Arrays and linked lists (set B)",
+   "course": "APS",
+   "topic": "arrays-lists"
+  },
+  "aps-exercises-complexity-a": {
+   "title": "APS – Exercises: Algorithm complexity (set A)",
+   "course": "APS",
+   "topic": "complexity"
+  },
+  "aps-exercises-complexity-b": {
+   "title": "APS – Exercises: Algorithm complexity (set B)",
+   "course": "APS",
+   "topic": "complexity"
+  },
+  "aps-exercises-graph-algorithms-a": {
+   "title": "APS – Exercises: Graph algorithms (set A)",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "aps-exercises-graph-algorithms-b": {
+   "title": "APS – Exercises: Graph algorithms (set B)",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "aps-exercises-graph-algorithms-c": {
+   "title": "APS – Exercises: Graph algorithms (set C)",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "aps-exercises-graph-algorithms-d": {
+   "title": "APS – Exercises: Graph algorithms (set D)",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "aps-exercises-graphs-a": {
+   "title": "APS – Exercises: Graphs (set A)",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "aps-exercises-graphs-b": {
+   "title": "APS – Exercises: Graphs (set B)",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "aps-exercises-graphs-c": {
+   "title": "APS – Exercises: Graphs (set C)",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "aps-exercises-graphs-d": {
+   "title": "APS – Exercises: Graphs (set D)",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "aps-exercises-hashing-a": {
+   "title": "APS – Exercises: Hashing (set A)",
+   "course": "APS",
+   "topic": "hashing"
+  },
+  "aps-exercises-hashing-b": {
+   "title": "APS – Exercises: Hashing (set B)",
+   "course": "APS",
+   "topic": "hashing"
+  },
+  "aps-exercises-intro-to-java-a": {
+   "title": "APS – Exercises: Introduction to Java (set A)",
+   "course": "APS",
+   "topic": "intro-to-java"
+  },
+  "aps-exercises-intro-to-java-b": {
+   "title": "APS – Exercises: Introduction to Java (set B)",
+   "course": "APS",
+   "topic": "intro-to-java"
+  },
+  "aps-exercises-search-trees-a": {
+   "title": "APS – Exercises: Search trees and heaps (set A)",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "aps-exercises-search-trees-b": {
+   "title": "APS – Exercises: Search trees and heaps (set B)",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "aps-exercises-search-trees-c": {
+   "title": "APS – Exercises: Search trees and heaps (set C)",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "aps-exercises-search-trees-d": {
+   "title": "APS – Exercises: Search trees and heaps (set D)",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "aps-exercises-sorting-a": {
+   "title": "APS – Exercises: Sorting (set A)",
+   "course": "APS",
+   "topic": "sorting"
+  },
+  "aps-exercises-sorting-b": {
+   "title": "APS – Exercises: Sorting (set B)",
+   "course": "APS",
+   "topic": "sorting"
+  },
+  "aps-exercises-stacks-queues-a": {
+   "title": "APS – Exercises: Stacks and queues (set A)",
+   "course": "APS",
+   "topic": "stacks-queues"
+  },
+  "aps-exercises-stacks-queues-b": {
+   "title": "APS – Exercises: Stacks and queues (set B)",
+   "course": "APS",
+   "topic": "stacks-queues"
+  },
+  "aps-exercises-techniques-a": {
+   "title": "APS – Exercises: Algorithm design techniques (set A)",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "aps-exercises-techniques-b": {
+   "title": "APS – Exercises: Algorithm design techniques (set B)",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "aps-exercises-techniques-c": {
+   "title": "APS – Exercises: Algorithm design techniques (set C)",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "aps-exercises-techniques-d": {
+   "title": "APS – Exercises: Algorithm design techniques (set D)",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "aps-exercises-trees-a": {
+   "title": "APS – Exercises: Trees (set A)",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "aps-exercises-trees-b": {
+   "title": "APS – Exercises: Trees (set B)",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "aps-exercises-trees-c": {
+   "title": "APS – Exercises: Trees (set C)",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "aps-exercises-trees-d": {
+   "title": "APS – Exercises: Trees (set D)",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "aps-lecture-01": {
+   "title": "APS 01 – Algorithm complexity",
+   "course": "APS",
+   "topic": "complexity"
+  },
+  "aps-lecture-02-03": {
+   "title": "APS 02–03 – Arrays and lists",
+   "course": "APS",
+   "topic": "arrays-lists"
+  },
+  "aps-lecture-04-05": {
+   "title": "APS 04–05 – Algorithm techniques",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "aps-lecture-06": {
+   "title": "APS 06 – One-dimensional data structures",
+   "course": "APS",
+   "topic": "stacks-queues"
+  },
+  "aps-lecture-07": {
+   "title": "APS 07 – Sorting",
+   "course": "APS",
+   "topic": "sorting"
+  },
+  "c-00a619807375": {
+   "title": "Internet and internet services",
+   "course": "IPKS",
+   "topic": "internet-services-ipks"
+  },
+  "c-13e9fe589180": {
+   "title": "JavaScript objects",
+   "course": "IPKS",
+   "topic": "objects-js-ipks"
+  },
+  "c-18bf134c318c": {
+   "title": "OOP concepts: theory",
+   "course": "NP",
+   "topic": "oop-concepts-np"
+  },
+  "c-27203f952682": {
+   "title": "IPKS Midterm 1: past exam theory questions",
+   "course": "IPKS",
+   "topic": "midterms-ipks"
+  },
+  "c-38a7510c35f8": {
+   "title": "Collections and comparators: theory",
+   "course": "NP",
+   "topic": "collections-comparators-np"
+  },
+  "c-42f5e7bd81aa": {
+   "title": "JavaScript arrays",
+   "course": "IPKS",
+   "topic": "arrays-js-ipks"
+  },
+  "c-6a19e496f5ec": {
+   "title": "Lambdas: theory",
+   "course": "NP",
+   "topic": "lambdas-np"
+  },
+  "c-a71e0eacadc2": {
+   "title": "Generics: theory",
+   "course": "NP",
+   "topic": "generics-np"
+  },
+  "c-b5ade1310205": {
+   "title": "java.time: theory",
+   "course": "NP",
+   "topic": "java-time-np"
+  },
+  "c-caf8f1505192": {
+   "title": "DOM and BOM",
+   "course": "IPKS",
+   "topic": "dom-ipks"
+  },
+  "c-d6007ada5de3": {
+   "title": "JavaScript functions and built-in functions",
+   "course": "IPKS",
+   "topic": "functions-js-ipks"
+  },
+  "c-e2730ae2c863": {
+   "title": "Maps: theory",
+   "course": "NP",
+   "topic": "maps-np"
+  },
+  "c-fb252b6e149c": {
+   "title": "JavaScript basics, types and operators",
+   "course": "IPKS",
+   "topic": "js-fundamentals-ipks"
+  },
+  "demo-exam-1": {
+   "title": "Demo Quiz",
+   "course": "DM",
+   "topic": ""
+  },
+  "demo-v1": {
+   "title": "Demo Quiz",
+   "course": "DM",
+   "topic": ""
+  },
+  "demo-v2": {
+   "title": "Tables & Code Snippets",
+   "course": "DM",
+   "topic": ""
+  },
+  "demo-v3": {
+   "title": "Fill In The Blanks Rework",
+   "course": "DM",
+   "topic": ""
+  },
+  "demo-v4": {
+   "title": "Question Dependencies [Deprecated]",
+   "course": "DM",
+   "topic": ""
+  },
+  "demo-v5": {
+   "title": "Version 1.1 - Select",
+   "course": "DM",
+   "topic": ""
+  },
+  "demo-v6": {
+   "title": "Version 1.2 - D&D, Image Hotspots",
+   "course": "DM",
+   "topic": ""
+  },
+  "demo-v7": {
+   "title": "Version 1.3 - Grouped and Code Completion Questions",
+   "course": "DM",
+   "topic": ""
+  },
+  "demo-v8": {
+   "title": "Release 2.0",
+   "course": "DM",
+   "topic": ""
+  },
+  "dig-exam-basics": {
+   "title": "DIG – Digitization basics",
+   "course": "DIG",
+   "topic": "basics"
+  },
+  "dig-exam-color": {
+   "title": "DIG – Light and color",
+   "course": "DIG",
+   "topic": "color"
+  },
+  "dig-exam-compression": {
+   "title": "DIG – Image compression",
+   "course": "DIG",
+   "topic": "compression"
+  },
+  "dig-exam-medicine": {
+   "title": "DIG – Digitization in medicine",
+   "course": "DIG",
+   "topic": "medicine"
+  },
+  "dig-exam-planning": {
+   "title": "DIG – Planning a digitization project",
+   "course": "DIG",
+   "topic": "planning"
+  },
+  "dig-midterm-1-2024": {
+   "title": "DIG – First midterm 2024",
+   "course": "DIG",
+   "topic": "midterms"
+  },
+  "dig-notes-gimp-raw": {
+   "title": "DIG – GIMP and RAW/JPEG",
+   "course": "DIG",
+   "topic": "gimp"
+  },
+  "dig-notes-planning-terms": {
+   "title": "DIG – Planning and terminology",
+   "course": "DIG",
+   "topic": "planning"
+  },
+  "dig-notes-sound": {
+   "title": "DIG – Sound digitization",
+   "course": "DIG",
+   "topic": "sound"
+  },
+  "eikt-chapter-01": {
+   "title": "Chapter 1: What Is Economics?",
+   "course": "EIKT",
+   "topic": "what-is-economics"
+  },
+  "eikt-chapter-02": {
+   "title": "Chapter 2: The Economic Problem",
+   "course": "EIKT",
+   "topic": "the-economic-problem"
+  },
+  "eikt-chapter-03": {
+   "title": "Chapter 3: Demand, Supply, and Market Equilibrium",
+   "course": "EIKT",
+   "topic": "demand-supply-and-market-equilibrium"
+  },
+  "eikt-chapter-04": {
+   "title": "Chapter 4: Elasticity",
+   "course": "EIKT",
+   "topic": "elasticity"
+  },
+  "eikt-chapter-05": {
+   "title": "Chapter 5: Efficiency and Equity",
+   "course": "EIKT",
+   "topic": "efficiency-and-equity"
+  },
+  "ipks-web-cryptocurrencies": {
+   "title": "2nd midterm task: Cryptocurrencies",
+   "course": "IPKS",
+   "topic": "web-tasks-ipks"
+  },
+  "ipks-web-drone-flights": {
+   "title": "1st midterm task: Drone flight registration (Регистрирај лет)",
+   "course": "IPKS",
+   "topic": "web-tasks-ipks"
+  },
+  "ipks-web-lotto-combinations": {
+   "title": "1st midterm task: Lotto combinations",
+   "course": "IPKS",
+   "topic": "web-tasks-ipks"
+  },
+  "ipks-web-number-convert": {
+   "title": "Midterm task: Ten-digit number (CONVERT, STORE, CHECK)",
+   "course": "IPKS",
+   "topic": "web-tasks-ipks"
+  },
+  "ipks-web-number-flip": {
+   "title": "Midterm task: Ten-digit number (FLIP, STORE, CHECK)",
+   "course": "IPKS",
+   "topic": "web-tasks-ipks"
+  },
+  "ipks-web-online-classes": {
+   "title": "1st midterm task: Online classes",
+   "course": "IPKS",
+   "topic": "web-tasks-ipks"
+  },
+  "ipks-web-online-shop": {
+   "title": "1st midterm task: Online shop",
+   "course": "IPKS",
+   "topic": "web-tasks-ipks"
+  },
+  "ipks-web-solar-planets": {
+   "title": "2nd midterm task: Solar System (planets and moons)",
+   "course": "IPKS",
+   "topic": "web-tasks-ipks"
+  },
+  "ipks-web-vehicle-insurance": {
+   "title": "1st midterm task: Vehicle insurance bills (Осигурување на возила)",
+   "course": "IPKS",
+   "topic": "web-tasks-ipks"
+  },
+  "kmib-bank-application": {
+   "title": "KMiB – Bank: application layer",
+   "course": "KMiB",
+   "topic": "application-layer"
+  },
+  "kmib-bank-intro": {
+   "title": "KMiB – Bank: introduction and layers",
+   "course": "KMiB",
+   "topic": "introduction"
+  },
+  "kmib-bank-transport": {
+   "title": "KMiB – Bank: transport layer",
+   "course": "KMiB",
+   "topic": "transport-layer"
+  },
+  "kmib-lectures-review": {
+   "title": "KMiB – Lectures 1–3: extra questions",
+   "course": "KMiB",
+   "topic": ""
+  },
+  "kmib-midterm-2021-11-20": {
+   "title": "KMiB – Midterm 20.11.2021",
+   "course": "KMiB",
+   "topic": "midterms"
+  },
+  "kmib-midterm-2021-22": {
+   "title": "KMiB – Midterm 2021/22 (theory)",
+   "course": "KMiB",
+   "topic": "midterms"
+  },
+  "kmib-problems-network": {
+   "title": "KMiB – Problems: delay, throughput, caching",
+   "course": "KMiB",
+   "topic": "problems"
+  },
+  "kmib-problems-transport": {
+   "title": "KMiB – Problems: HTTP, checksum, TCP",
+   "course": "KMiB",
+   "topic": "problems"
+  },
+  "m1-analysis": {
+   "title": "Analysis of functions",
+   "course": "M1",
+   "topic": "analysis"
+  },
+  "m1-derivatives": {
+   "title": "Derivatives and tangents",
+   "course": "M1",
+   "topic": "derivatives"
+  },
+  "m1-exp-log": {
+   "title": "Exponential and logarithmic models",
+   "course": "M1",
+   "topic": "exp-log"
+  },
+  "m1-functions": {
+   "title": "Functions and graphs",
+   "course": "M1",
+   "topic": "functions"
+  },
+  "m1-geogebra-commands": {
+   "title": "GeoGebra commands",
+   "course": "M1",
+   "topic": "geogebra"
+  },
+  "m1-integrals": {
+   "title": "Integrals and areas",
+   "course": "M1",
+   "topic": "integrals"
+  },
+  "m1-limits": {
+   "title": "Limits and continuity",
+   "course": "M1",
+   "topic": "limits"
+  },
+  "m1-past-2014-06": {
+   "title": "Practical exam, June 2014",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-2016-01-g3": {
+   "title": "Practical exam, February 2016 (group 3)",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-2016-01-g4": {
+   "title": "Practical exam, February 2016 (group 4)",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-2020-03-g1t1": {
+   "title": "Practical exam, March 2020 (group 1, slot 1)",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-2020-03-g1t1b": {
+   "title": "Practical exam, March 2020 (group 1, slot 1, version B)",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-2020-03-g1t2": {
+   "title": "Practical exam, March 2020 (group 1, slot 2)",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-2020-03-g2t1": {
+   "title": "Practical exam, March 2020 (group 2, slot 1)",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-2020-03-g2t2": {
+   "title": "Practical exam, March 2020 (group 2, slot 2)",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-2023-06": {
+   "title": "Practical exam, June 2023",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-2024": {
+   "title": "Practical exam, 2024",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-2024-03": {
+   "title": "Practical exam, March 2024 (Moodle)",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-august-g1": {
+   "title": "Practical exam, August (group 1)",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-august-g2": {
+   "title": "Practical exam, August (group 2)",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-june-g1": {
+   "title": "Practical exam, June (group 1)",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-june-g2": {
+   "title": "Practical exam, June (group 2)",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-moodle-a": {
+   "title": "Moodle practical A",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-moodle-b": {
+   "title": "Moodle practical B",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-past-moodle-c": {
+   "title": "Moodle practical C",
+   "course": "M1",
+   "topic": "past-exams"
+  },
+  "m1-tables-equations": {
+   "title": "Tables and equations",
+   "course": "M1",
+   "topic": "equations"
+  },
+  "m2-functions": {
+   "title": "Functions",
+   "course": "M2",
+   "topic": "functions"
+  },
+  "m2-induction": {
+   "title": "Mathematical induction",
+   "course": "M2",
+   "topic": "induction"
+  },
+  "m2-inference": {
+   "title": "Rules of inference",
+   "course": "M2",
+   "topic": "inference"
+  },
+  "m2-logic": {
+   "title": "Propositional logic",
+   "course": "M2",
+   "topic": "logic"
+  },
+  "m2-number-bases": {
+   "title": "Number bases",
+   "course": "M2",
+   "topic": "number-bases"
+  },
+  "m2-past-dm-exam-2020-09": {
+   "title": "DM Exam, 02.09.2020",
+   "course": "M2",
+   "topic": "past-exams"
+  },
+  "m2-past-dm-exam-2023-02": {
+   "title": "DM Exam, 16.02.2023",
+   "course": "M2",
+   "topic": "past-exams"
+  },
+  "m2-past-dm-exam-2023-06": {
+   "title": "DM Exam, 22.06.2023",
+   "course": "M2",
+   "topic": "past-exams"
+  },
+  "m2-past-dm-exam-2023-09": {
+   "title": "DM Exam, 04.09.2023",
+   "course": "M2",
+   "topic": "past-exams"
+  },
+  "m2-past-dm-exam-2024-01": {
+   "title": "DM Exam, January 2024 (Moodle)",
+   "course": "M2",
+   "topic": "past-exams"
+  },
+  "m2-past-dm-exam-2024-09": {
+   "title": "DM Exam, September 2024",
+   "course": "M2",
+   "topic": "past-exams"
+  },
+  "m2-past-dm-mid1-2021-04": {
+   "title": "DM Midterm 1, 03.04.2021",
+   "course": "M2",
+   "topic": "past-midterm-1"
+  },
+  "m2-past-dm-mid1-2022-12": {
+   "title": "DM Midterm 1, 03.12.2022",
+   "course": "M2",
+   "topic": "past-midterm-1"
+  },
+  "m2-past-dm-mid1-2022-23": {
+   "title": "DM Midterms 2022/23: part 1 topics",
+   "course": "M2",
+   "topic": "past-midterm-1"
+  },
+  "m2-past-dm-mid2-2022-23": {
+   "title": "DM Midterms 2022/23: part 2 topics",
+   "course": "M2",
+   "topic": "past-midterm-2"
+  },
+  "m2-past-dm-mid2-2023-01": {
+   "title": "DM Midterm 2, 24.01.2023",
+   "course": "M2",
+   "topic": "past-midterm-2"
+  },
+  "m2-past-exam-2024-01": {
+   "title": "Exam, January 2024 (written)",
+   "course": "M2",
+   "topic": "past-exams"
+  },
+  "m2-past-exam-2025-02": {
+   "title": "Exam, February 2025",
+   "course": "M2",
+   "topic": "past-exams"
+  },
+  "m2-past-itom-mid2": {
+   "title": "ITOM Midterm 2 (older Moodle)",
+   "course": "M2",
+   "topic": "past-midterm-2"
+  },
+  "m2-past-mid1-2023-11": {
+   "title": "Midterm 1, 23.11.2023 (written)",
+   "course": "M2",
+   "topic": "past-midterm-1"
+  },
+  "m2-past-mid1-2023-24": {
+   "title": "Midterm 1, 2023/24 (Moodle)",
+   "course": "M2",
+   "topic": "past-midterm-1"
+  },
+  "m2-past-mid1-2024-12": {
+   "title": "Midterm 1, December 2024",
+   "course": "M2",
+   "topic": "past-midterm-1"
+  },
+  "m2-past-mid1-sample": {
+   "title": "Midterm 1, sample written paper",
+   "course": "M2",
+   "topic": "past-midterm-1"
+  },
+  "m2-past-mid2-2024-01": {
+   "title": "Midterm 2, January 2024 (Moodle)",
+   "course": "M2",
+   "topic": "past-midterm-2"
+  },
+  "m2-predicates": {
+   "title": "Predicates and quantifiers",
+   "course": "M2",
+   "topic": "predicates"
+  },
+  "m2-proofs": {
+   "title": "Proof methods",
+   "course": "M2",
+   "topic": "proofs"
+  },
+  "m2-relations": {
+   "title": "Relations and orders",
+   "course": "M2",
+   "topic": "relations"
+  },
+  "m2-sequences": {
+   "title": "Sequences and sums",
+   "course": "M2",
+   "topic": "sequences"
+  },
+  "m2-sets": {
+   "title": "Sets",
+   "course": "M2",
+   "topic": "sets"
+  },
+  "m3-bernoulli": {
+   "title": "Bernoulli trials",
+   "course": "M3",
+   "topic": "bernoulli"
+  },
+  "m3-chi-square-tests": {
+   "title": "Pearson's χ² tests",
+   "course": "M3",
+   "topic": "chi-square-tests"
+  },
+  "m3-chi-t-f": {
+   "title": "χ², t and F distributions",
+   "course": "M3",
+   "topic": "chi-t-f"
+  },
+  "m3-colloquium-chi-square": {
+   "title": "Colloquium tasks: χ² tests (paper and R)",
+   "course": "M3",
+   "topic": "chi-square-tests"
+  },
+  "m3-colloquium-clt": {
+   "title": "Colloquium tasks: the central limit theorem",
+   "course": "M3",
+   "topic": "samples-clt"
+  },
+  "m3-colloquium-functions": {
+   "title": "Colloquium tasks: functions of random variables",
+   "course": "M3",
+   "topic": "functions-of-rv"
+  },
+  "m3-colloquium-mle": {
+   "title": "Colloquium tasks: maximum likelihood in R",
+   "course": "M3",
+   "topic": "estimators"
+  },
+  "m3-colloquium-simulation": {
+   "title": "Colloquium tasks: simulation in R",
+   "course": "M3",
+   "topic": "working-with-r"
+  },
+  "m3-colloquium-tests": {
+   "title": "Colloquium tasks: parametric tests (paper and R)",
+   "course": "M3",
+   "topic": "parametric-tests"
+  },
+  "m3-colloquium1-combinatorics": {
+   "title": "Colloquium 1 tasks: combinatorics",
+   "course": "M3",
+   "topic": "combinatorics"
+  },
+  "m3-colloquium1-conditional": {
+   "title": "Colloquium 1 tasks: total probability and Bayes",
+   "course": "M3",
+   "topic": "conditional-probability"
+  },
+  "m3-colloquium1-discrete": {
+   "title": "Colloquium 1 tasks: a discrete random variable",
+   "course": "M3",
+   "topic": "discrete-rv"
+  },
+  "m3-colloquium1-vectors": {
+   "title": "Colloquium 1 tasks: a random vector",
+   "course": "M3",
+   "topic": "random-vectors"
+  },
+  "m3-combinatorics": {
+   "title": "Combinatorics: the art of counting",
+   "course": "M3",
+   "topic": "combinatorics"
+  },
+  "m3-conditional-probability": {
+   "title": "Conditional probability, independence and Bayes",
+   "course": "M3",
+   "topic": "conditional-probability"
+  },
+  "m3-continuous-rv": {
+   "title": "Continuous random variables",
+   "course": "M3",
+   "topic": "continuous-rv"
+  },
+  "m3-discrete-rv": {
+   "title": "Discrete random variables",
+   "course": "M3",
+   "topic": "discrete-rv"
+  },
+  "m3-estimators": {
+   "title": "Estimators: method of moments and maximum likelihood",
+   "course": "M3",
+   "topic": "estimators"
+  },
+  "m3-expectation-variance": {
+   "title": "Expectation, variance and covariance",
+   "course": "M3",
+   "topic": "expectation-variance"
+  },
+  "m3-functions-of-rv": {
+   "title": "Functions of random variables",
+   "course": "M3",
+   "topic": "functions-of-rv"
+  },
+  "m3-parametric-tests": {
+   "title": "Parametric tests",
+   "course": "M3",
+   "topic": "parametric-tests"
+  },
+  "m3-past-exam-2021-02": {
+   "title": "Exam, February 2021",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2021-06": {
+   "title": "Exam, June 2021",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2021-08": {
+   "title": "Exam, 24.08.2021",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2022-02-g1": {
+   "title": "Exam, 09.02.2022 · Group 1",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2022-02-g2": {
+   "title": "Exam, 09.02.2022 · Group 2",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2022-02-g3": {
+   "title": "Exam, 09.02.2022 · Group 3",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2022-06-g1": {
+   "title": "Exam, 15.06.2022 · Group 1",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2022-06-g2": {
+   "title": "Exam, 15.06.2022 · Group 2",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2022-08-g1": {
+   "title": "Exam, 25.08.2022 · Group 1",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2022-08-g2": {
+   "title": "Exam, 25.08.2022 · Group 2",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2023-02-g1": {
+   "title": "Exam, 10.02.2023 · Group 1",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2023-02-g2": {
+   "title": "Exam, 10.02.2023 · Group 2",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2023-06-g1": {
+   "title": "Exam, 13.06.2023 · Group 1",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2023-06-g2": {
+   "title": "Exam, 13.06.2023 · Group 2",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2023-08-g1": {
+   "title": "Exam, 21.08.2023 · Group I",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2023-08-g2": {
+   "title": "Exam, 21.08.2023 · Group II",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2024-02-g1": {
+   "title": "Exam, 06.02.2024 · Group I",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2024-02-g2": {
+   "title": "Exam, 06.02.2024 · Group II",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2024-06-g1": {
+   "title": "Exam, 11.06.2024 · Group I",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2024-06-g2": {
+   "title": "Exam, 11.06.2024 · Group II",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2024-09-g1": {
+   "title": "Exam, 04.09.2024 · Group I",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2024-09-g2": {
+   "title": "Exam, 04.09.2024 · Group II",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2025-02-g1": {
+   "title": "Exam, 03.02.2025 · Group 1",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2025-02-g2": {
+   "title": "Exam, 03.02.2025 · Group 2",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2025-06-g1": {
+   "title": "Exam (Mathematics 3), June 2025 · Group 1",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-exam-2025-06-g2": {
+   "title": "Exam (Mathematics 3), June 2025 · Group 2",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-kol1-2021-11": {
+   "title": "Colloquium 1, 22.11.2021",
+   "course": "M3",
+   "topic": "past-midterm-1"
+  },
+  "m3-past-kol1-2022-11-g1": {
+   "title": "Colloquium 1, 23.11.2022 · Group I",
+   "course": "M3",
+   "topic": "past-midterm-1"
+  },
+  "m3-past-kol1-2022-11-g2": {
+   "title": "Colloquium 1, 23.11.2022 · Group II",
+   "course": "M3",
+   "topic": "past-midterm-1"
+  },
+  "m3-past-kol1-2023-11-g1": {
+   "title": "Colloquium 1, 20.11.2023 · Group 1",
+   "course": "M3",
+   "topic": "past-midterm-1"
+  },
+  "m3-past-kol1-2023-11-g2": {
+   "title": "Colloquium 1, 20.11.2023 · Group 2",
+   "course": "M3",
+   "topic": "past-midterm-1"
+  },
+  "m3-past-kol1-2024-11-g1": {
+   "title": "Colloquium 1, 20.11.2024 · Group 1",
+   "course": "M3",
+   "topic": "past-midterm-1"
+  },
+  "m3-past-kol1-2024-11-g2": {
+   "title": "Colloquium 1, 20.11.2024 · Group 2",
+   "course": "M3",
+   "topic": "past-midterm-1"
+  },
+  "m3-past-kol1-2024-11-vis": {
+   "title": "Colloquium 1 (ВиС), 20.11.2024 · Groups 1 and 2",
+   "course": "M3",
+   "topic": "past-midterm-1"
+  },
+  "m3-past-kol1-group-a-photos": {
+   "title": "Colloquium 1 tasks 7–10, Group A (photos)",
+   "course": "M3",
+   "topic": "past-midterm-1"
+  },
+  "m3-past-kol2-2021": {
+   "title": "Colloquium 2, 2021",
+   "course": "M3",
+   "topic": "past-midterm-2"
+  },
+  "m3-past-kol2-2022": {
+   "title": "Colloquium 2, 2022",
+   "course": "M3",
+   "topic": "past-midterm-2"
+  },
+  "m3-past-kol2-2023-01-g1": {
+   "title": "Colloquium 2, 18.01.2023 · Group I",
+   "course": "M3",
+   "topic": "past-midterm-2"
+  },
+  "m3-past-kol2-2023-01-g2": {
+   "title": "Colloquium 2, 18.01.2023 · Group II",
+   "course": "M3",
+   "topic": "past-midterm-2"
+  },
+  "m3-past-kol2-2025-01-g1": {
+   "title": "Colloquium 2, January 2025 · Group 1",
+   "course": "M3",
+   "topic": "past-midterm-2"
+  },
+  "m3-past-kol2-2025-01-g2": {
+   "title": "Colloquium 2, January 2025 · Group 2",
+   "course": "M3",
+   "topic": "past-midterm-2"
+  },
+  "m3-past-theory-2013-2016": {
+   "title": "Theory tests 2013–2016 (written down by students)",
+   "course": "M3",
+   "topic": "past-theory"
+  },
+  "m3-past-theory-2021-02": {
+   "title": "Theory exam, February 2021",
+   "course": "M3",
+   "topic": "past-theory"
+  },
+  "m3-past-theory-2022-02": {
+   "title": "Exam theory test (Moodle), 09.02.2022",
+   "course": "M3",
+   "topic": "past-theory"
+  },
+  "m3-past-theory-2022-06": {
+   "title": "Exam theory test (Moodle), 15.06.2022",
+   "course": "M3",
+   "topic": "past-theory"
+  },
+  "m3-past-theory-kol1-2021-11": {
+   "title": "Colloquium 1 theory test (Moodle), November 2021",
+   "course": "M3",
+   "topic": "past-theory"
+  },
+  "m3-past-theory-moodle-bank": {
+   "title": "Theory questions from Moodle tests (collected, 2021–2023)",
+   "course": "M3",
+   "topic": "past-theory"
+  },
+  "m3-past-vis-exam-2007-06": {
+   "title": "Exam (statistics), 25.06.2007",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-vis-exam-2009-06": {
+   "title": "Exam, June 2009",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-vis-exam-2011-06": {
+   "title": "Exam, 01.06.2011 (and June 2011, paper 2)",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-vis-exam-2011-08": {
+   "title": "Exam, August 2011",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-vis-exam-2012-01": {
+   "title": "Exam, 20.01.2012 · Group 1",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-vis-exam-2012-06-08": {
+   "title": "Exam, 08.06.2012",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-vis-exam-2012-06-20": {
+   "title": "Exam, 20.06.2012",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-vis-exam-2013-02": {
+   "title": "Exam, 14.02.2013",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-vis-exam-2013-08": {
+   "title": "Exam, 21.08.2013 · Group 1",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-vis-exam-2015-01": {
+   "title": "Exam, 31.01.2015 (groups I and IV)",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-vis-exam-2015-06": {
+   "title": "Exam, 08.06.2015 (groups I and II)",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-vis-exam-2015-08": {
+   "title": "Exam, 17.08.2015 · Group 3",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-vis-exam-2016-01": {
+   "title": "Exam, 22.01.2016 (groups I and II)",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-vis-exam-loose": {
+   "title": "Exam tasks from single photos (2020 and undated)",
+   "course": "M3",
+   "topic": "past-exams"
+  },
+  "m3-past-vis-kol1-2006": {
+   "title": "Colloquium 1, 2006 · Group II",
+   "course": "M3",
+   "topic": "past-midterm-1"
+  },
+  "m3-past-vis-kol1-2010-11": {
+   "title": "Colloquium 1, 17.11.2010 · Group 2",
+   "course": "M3",
+   "topic": "past-midterm-1"
+  },
+  "m3-past-vis-kol1-2011-11-12": {
+   "title": "Colloquium 1, 12.11.2011",
+   "course": "M3",
+   "topic": "past-midterm-1"
+  },
+  "m3-past-vis-kol1-2011-11-18": {
+   "title": "Colloquium 1, 18.11.2011 · Group 2",
+   "course": "M3",
+   "topic": "past-midterm-1"
+  },
+  "m3-past-vis-kol1-2014-11": {
+   "title": "Colloquium 1, 08.11.2014 · Group III",
+   "course": "M3",
+   "topic": "past-midterm-1"
+  },
+  "m3-past-vis-kol1-2015-10": {
+   "title": "Colloquium 1, 31.10.2015",
+   "course": "M3",
+   "topic": "past-midterm-1"
+  },
+  "m3-past-vis-kol1-undated": {
+   "title": "Colloquium 1 (date unknown) · Group 1",
+   "course": "M3",
+   "topic": "past-midterm-1"
+  },
+  "m3-past-vis-kol2-2006": {
+   "title": "Colloquium 2, 2006 · Group 1",
+   "course": "M3",
+   "topic": "past-midterm-2"
+  },
+  "m3-past-vis-kol2-2011-01": {
+   "title": "Colloquium 2, 12.01.2011",
+   "course": "M3",
+   "topic": "past-midterm-2"
+  },
+  "m3-past-vis-kol2-2011-12": {
+   "title": "Colloquium 2, 28.12.2011 · Group 2",
+   "course": "M3",
+   "topic": "past-midterm-2"
+  },
+  "m3-past-vis-kol2-2012-12": {
+   "title": "Colloquium 2, 22.12.2012",
+   "course": "M3",
+   "topic": "past-midterm-2"
+  },
+  "m3-past-vis-kol2-2013-12": {
+   "title": "Colloquium 2, December 2013",
+   "course": "M3",
+   "topic": "past-midterm-2"
+  },
+  "m3-past-vis-kol2-2014-12": {
+   "title": "Colloquium 2, 29.12.2014 · Group II",
+   "course": "M3",
+   "topic": "past-midterm-2"
+  },
+  "m3-past-vis-kol2-2015-12": {
+   "title": "Colloquium 2, 23.12.2015 · Group III",
+   "course": "M3",
+   "topic": "past-midterm-2"
+  },
+  "m3-past-vis-kol2-moodle-2022": {
+   "title": "Colloquium 2 tasks (Moodle screenshots, 2021/22)",
+   "course": "M3",
+   "topic": "past-midterm-2"
+  },
+  "m3-past-vis-kol3-2006-2009": {
+   "title": "Colloquium 3 (statistics), 2006 and 2009",
+   "course": "M3",
+   "topic": "past-midterm-2"
+  },
+  "m3-past-vis-oral-2011-06": {
+   "title": "Oral exam, 16.06.2011",
+   "course": "M3",
+   "topic": "past-theory"
+  },
+  "m3-past-vis-practical": {
+   "title": "Practical exams (R), 2017, 2019 and 2022",
+   "course": "M3",
+   "topic": "past-theory"
+  },
+  "m3-probability": {
+   "title": "Events and probability",
+   "course": "M3",
+   "topic": "probability"
+  },
+  "m3-random-vectors": {
+   "title": "Random vectors: joint tables",
+   "course": "M3",
+   "topic": "random-vectors"
+  },
+  "m3-samples-clt": {
+   "title": "Samples and the central limit theorem",
+   "course": "M3",
+   "topic": "samples-clt"
+  },
+  "np-exercises-collections-comparators-np-a": {
+   "title": "NP – Exercises: Collections, Comparable and Comparator (set A)",
+   "course": "NP",
+   "topic": "collections-comparators-np"
+  },
+  "np-exercises-collections-comparators-np-b": {
+   "title": "NP – Exercises: Collections, Comparable and Comparator (set B)",
+   "course": "NP",
+   "topic": "collections-comparators-np"
+  },
+  "np-exercises-concurrency-np-a": {
+   "title": "NP – Exercises: Concurrency (set A)",
+   "course": "NP",
+   "topic": "concurrency-np"
+  },
+  "np-exercises-concurrency-np-b": {
+   "title": "NP – Exercises: Concurrency (set B)",
+   "course": "NP",
+   "topic": "concurrency-np"
+  },
+  "np-exercises-design-patterns-np-a": {
+   "title": "NP – Exercises: Design patterns (set A)",
+   "course": "NP",
+   "topic": "design-patterns-np"
+  },
+  "np-exercises-design-patterns-np-b": {
+   "title": "NP – Exercises: Design patterns (set B)",
+   "course": "NP",
+   "topic": "design-patterns-np"
+  },
+  "np-exercises-exceptions-np-a": {
+   "title": "NP – Exercises: Exceptions (set A)",
+   "course": "NP",
+   "topic": "exceptions-np"
+  },
+  "np-exercises-exceptions-np-b": {
+   "title": "NP – Exercises: Exceptions (set B)",
+   "course": "NP",
+   "topic": "exceptions-np"
+  },
+  "np-exercises-generics-np-a": {
+   "title": "NP – Exercises: Generic programming (set A)",
+   "course": "NP",
+   "topic": "generics-np"
+  },
+  "np-exercises-generics-np-b": {
+   "title": "NP – Exercises: Generic programming (set B)",
+   "course": "NP",
+   "topic": "generics-np"
+  },
+  "np-exercises-io-np-a": {
+   "title": "NP – Exercises: Reading and writing data (set A)",
+   "course": "NP",
+   "topic": "io-np"
+  },
+  "np-exercises-io-np-b": {
+   "title": "NP – Exercises: Reading and writing data (set B)",
+   "course": "NP",
+   "topic": "io-np"
+  },
+  "np-exercises-java-time-np-a": {
+   "title": "NP – Exercises: Dates and times (set A)",
+   "course": "NP",
+   "topic": "java-time-np"
+  },
+  "np-exercises-java-time-np-b": {
+   "title": "NP – Exercises: Dates and times (set B)",
+   "course": "NP",
+   "topic": "java-time-np"
+  },
+  "np-exercises-lambdas-np-a": {
+   "title": "NP – Exercises: Lambdas and functional interfaces (set A)",
+   "course": "NP",
+   "topic": "lambdas-np"
+  },
+  "np-exercises-lambdas-np-b": {
+   "title": "NP – Exercises: Lambdas and functional interfaces (set B)",
+   "course": "NP",
+   "topic": "lambdas-np"
+  },
+  "np-exercises-maps-np-a": {
+   "title": "NP – Exercises: Maps (set A)",
+   "course": "NP",
+   "topic": "maps-np"
+  },
+  "np-exercises-maps-np-b": {
+   "title": "NP – Exercises: Maps (set B)",
+   "course": "NP",
+   "topic": "maps-np"
+  },
+  "np-exercises-oop-concepts-np-a": {
+   "title": "NP – Exercises: OOP concepts (set A)",
+   "course": "NP",
+   "topic": "oop-concepts-np"
+  },
+  "np-exercises-oop-concepts-np-b": {
+   "title": "NP – Exercises: OOP concepts (set B)",
+   "course": "NP",
+   "topic": "oop-concepts-np"
+  },
+  "np-exercises-streams-np-a": {
+   "title": "NP – Exercises: Stream API (set A)",
+   "course": "NP",
+   "topic": "streams-np"
+  },
+  "np-exercises-streams-np-b": {
+   "title": "NP – Exercises: Stream API (set B)",
+   "course": "NP",
+   "topic": "streams-np"
+  },
+  "ooaid-aud-activity": {
+   "title": "Activity diagrams: auditory exercises",
+   "course": "OOAiD",
+   "topic": "activity"
+  },
+  "ooaid-aud-class": {
+   "title": "Class diagrams: auditory exercises",
+   "course": "OOAiD",
+   "topic": "class"
+  },
+  "ooaid-aud-implementation": {
+   "title": "Implementation diagrams: auditory exercises",
+   "course": "OOAiD",
+   "topic": "implementation"
+  },
+  "ooaid-aud-sequence": {
+   "title": "Sequence diagrams: auditory exercises",
+   "course": "OOAiD",
+   "topic": "sequence"
+  },
+  "ooaid-aud-state": {
+   "title": "State diagrams: auditory exercises",
+   "course": "OOAiD",
+   "topic": "state"
+  },
+  "ooaid-aud-use-case": {
+   "title": "Use case diagrams: auditory exercises",
+   "course": "OOAiD",
+   "topic": "use-case"
+  },
+  "ooaid-exam-1": {
+   "title": "OOAID Exam 1",
+   "course": "OOAiD",
+   "topic": ""
+  },
+  "ooaid-exam-2": {
+   "title": "Use Case Diagrams",
+   "course": "OOAiD",
+   "topic": ""
+  },
+  "ooaid-exam-3": {
+   "title": "OOAD Exam — Use Case & Class Diagrams",
+   "course": "OOAiD",
+   "topic": ""
+  },
+  "ooaid-mid-activity": {
+   "title": "Activity diagrams: midterm tasks",
+   "course": "OOAiD",
+   "topic": "activity"
+  },
+  "ooaid-mid-class": {
+   "title": "Class diagrams: midterm tasks",
+   "course": "OOAiD",
+   "topic": "class"
+  },
+  "ooaid-mid-implementation": {
+   "title": "Implementation diagrams: midterm tasks",
+   "course": "OOAiD",
+   "topic": "implementation"
+  },
+  "ooaid-mid-sequence": {
+   "title": "Sequence diagrams: midterm tasks",
+   "course": "OOAiD",
+   "topic": "sequence"
+  },
+  "ooaid-mid-state": {
+   "title": "State diagrams: midterm tasks",
+   "course": "OOAiD",
+   "topic": "state"
+  },
+  "ooaid-mid-use-case": {
+   "title": "Use case diagrams: midterm tasks",
+   "course": "OOAiD",
+   "topic": "use-case"
+  },
+  "ooaid-third-part-car-dealership": {
+   "title": "Third part (Moodle): car dealership",
+   "course": "OOAiD",
+   "topic": ""
+  },
+  "oop-exercises-abstract-classes-cpp-a": {
+   "title": "OOP – Exercises: Abstract classes (set A)",
+   "course": "OOP",
+   "topic": "abstract-classes-cpp"
+  },
+  "oop-exercises-abstract-classes-cpp-b": {
+   "title": "OOP – Exercises: Abstract classes (set B)",
+   "course": "OOP",
+   "topic": "abstract-classes-cpp"
+  },
+  "oop-exercises-classes-cpp-a": {
+   "title": "OOP – Exercises: Classes (set A)",
+   "course": "OOP",
+   "topic": "classes-cpp"
+  },
+  "oop-exercises-classes-cpp-b": {
+   "title": "OOP – Exercises: Classes (set B)",
+   "course": "OOP",
+   "topic": "classes-cpp"
+  },
+  "oop-exercises-composition-cpp-a": {
+   "title": "OOP – Exercises: Composition (set A)",
+   "course": "OOP",
+   "topic": "composition-cpp"
+  },
+  "oop-exercises-composition-cpp-b": {
+   "title": "OOP – Exercises: Composition (set B)",
+   "course": "OOP",
+   "topic": "composition-cpp"
+  },
+  "oop-exercises-dynamic-allocation-cpp-a": {
+   "title": "OOP – Exercises: Dynamic allocation (set A)",
+   "course": "OOP",
+   "topic": "dynamic-allocation-cpp"
+  },
+  "oop-exercises-dynamic-allocation-cpp-b": {
+   "title": "OOP – Exercises: Dynamic allocation (set B)",
+   "course": "OOP",
+   "topic": "dynamic-allocation-cpp"
+  },
+  "oop-exercises-exceptions-and-files-cpp-a": {
+   "title": "OOP – Exercises: Exceptions and files (set A)",
+   "course": "OOP",
+   "topic": "exceptions-and-files-cpp"
+  },
+  "oop-exercises-exceptions-and-files-cpp-b": {
+   "title": "OOP – Exercises: Exceptions and files (set B)",
+   "course": "OOP",
+   "topic": "exceptions-and-files-cpp"
+  },
+  "oop-exercises-helpful-techniques-cpp-a": {
+   "title": "OOP – Exercises: Copy constructors, this, friend and static (set A)",
+   "course": "OOP",
+   "topic": "helpful-techniques-cpp"
+  },
+  "oop-exercises-helpful-techniques-cpp-b": {
+   "title": "OOP – Exercises: Copy constructors, this, friend and static (set B)",
+   "course": "OOP",
+   "topic": "helpful-techniques-cpp"
+  },
+  "oop-exercises-inheritance-cpp-a": {
+   "title": "OOP – Exercises: Inheritance (set A)",
+   "course": "OOP",
+   "topic": "inheritance-cpp"
+  },
+  "oop-exercises-inheritance-cpp-b": {
+   "title": "OOP – Exercises: Inheritance (set B)",
+   "course": "OOP",
+   "topic": "inheritance-cpp"
+  },
+  "oop-exercises-multiple-inheritance-cpp-a": {
+   "title": "OOP – Exercises: Multiple inheritance (set A)",
+   "course": "OOP",
+   "topic": "multiple-inheritance-cpp"
+  },
+  "oop-exercises-multiple-inheritance-cpp-b": {
+   "title": "OOP – Exercises: Multiple inheritance (set B)",
+   "course": "OOP",
+   "topic": "multiple-inheritance-cpp"
+  },
+  "oop-exercises-operator-overloading-cpp-a": {
+   "title": "OOP – Exercises: Operator overloading (set A)",
+   "course": "OOP",
+   "topic": "operator-overloading-cpp"
+  },
+  "oop-exercises-operator-overloading-cpp-b": {
+   "title": "OOP – Exercises: Operator overloading (set B)",
+   "course": "OOP",
+   "topic": "operator-overloading-cpp"
+  },
+  "oop-exercises-polymorphism-cpp-a": {
+   "title": "OOP – Exercises: Polymorphism (set A)",
+   "course": "OOP",
+   "topic": "polymorphism-cpp"
+  },
+  "oop-exercises-polymorphism-cpp-b": {
+   "title": "OOP – Exercises: Polymorphism (set B)",
+   "course": "OOP",
+   "topic": "polymorphism-cpp"
+  },
+  "oop-exercises-structures-in-cpp-a": {
+   "title": "OOP – Exercises: Structures (set A)",
+   "course": "OOP",
+   "topic": "structures-in-cpp"
+  },
+  "oop-exercises-structures-in-cpp-b": {
+   "title": "OOP – Exercises: Structures (set B)",
+   "course": "OOP",
+   "topic": "structures-in-cpp"
+  },
+  "oop-exercises-templates-and-vectors-cpp-a": {
+   "title": "OOP – Exercises: Templates and vectors (set A)",
+   "course": "OOP",
+   "topic": "templates-and-vectors-cpp"
+  },
+  "oop-exercises-templates-and-vectors-cpp-b": {
+   "title": "OOP – Exercises: Templates and vectors (set B)",
+   "course": "OOP",
+   "topic": "templates-and-vectors-cpp"
+  },
+  "sp-exercises-array-algorithms-cpp-a": {
+   "title": "SP – Exercises: Simple array algorithms (set A)",
+   "course": "SP",
+   "topic": "array-algorithms-cpp"
+  },
+  "sp-exercises-array-algorithms-cpp-b": {
+   "title": "SP – Exercises: Simple array algorithms (set B)",
+   "course": "SP",
+   "topic": "array-algorithms-cpp"
+  },
+  "sp-exercises-arrays-matrices-cpp-a": {
+   "title": "SP – Exercises: Arrays and matrices (set A)",
+   "course": "SP",
+   "topic": "arrays-matrices-cpp"
+  },
+  "sp-exercises-arrays-matrices-cpp-b": {
+   "title": "SP – Exercises: Arrays and matrices (set B)",
+   "course": "SP",
+   "topic": "arrays-matrices-cpp"
+  },
+  "sp-exercises-c-strings-cpp-a": {
+   "title": "SP – Exercises: Strings (set A)",
+   "course": "SP",
+   "topic": "c-strings-cpp"
+  },
+  "sp-exercises-c-strings-cpp-b": {
+   "title": "SP – Exercises: Strings (set B)",
+   "course": "SP",
+   "topic": "c-strings-cpp"
+  },
+  "sp-exercises-control-structures-sp-a": {
+   "title": "SP – Exercises: Control structures (set A)",
+   "course": "SP",
+   "topic": "control-structures-sp"
+  },
+  "sp-exercises-control-structures-sp-b": {
+   "title": "SP – Exercises: Control structures (set B)",
+   "course": "SP",
+   "topic": "control-structures-sp"
+  },
+  "sp-exercises-functions-cpp-a": {
+   "title": "SP – Exercises: Functions (set A)",
+   "course": "SP",
+   "topic": "functions-cpp"
+  },
+  "sp-exercises-functions-cpp-b": {
+   "title": "SP – Exercises: Functions (set B)",
+   "course": "SP",
+   "topic": "functions-cpp"
+  },
+  "sp-exercises-intro-to-cpp-a": {
+   "title": "SP – Exercises: Introduction to C++ (set A)",
+   "course": "SP",
+   "topic": "intro-to-cpp"
+  },
+  "sp-exercises-intro-to-cpp-b": {
+   "title": "SP – Exercises: Introduction to C++ (set B)",
+   "course": "SP",
+   "topic": "intro-to-cpp"
+  },
+  "sp-exercises-recursion-cpp-a": {
+   "title": "SP – Exercises: Recursion (set A)",
+   "course": "SP",
+   "topic": "recursion-cpp"
+  },
+  "sp-exercises-recursion-cpp-b": {
+   "title": "SP – Exercises: Recursion (set B)",
+   "course": "SP",
+   "topic": "recursion-cpp"
+  }
+ },
+ "problems": {
+  "p-aps-lists-adjacent-duplicates": {
+   "title": "Remove adjacent duplicates",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "arrays-lists"
+  },
+  "p-aps-lists-sll-delete-all": {
+   "title": "Delete every occurrence",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "arrays-lists"
+  },
+  "p-aps-lists-sll-min-max-split": {
+   "title": "Split by the minimum and maximum",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "arrays-lists"
+  },
+  "p-aps-lists-sll-merge-pairs": {
+   "title": "Merge two lists in pairs",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "arrays-lists"
+  },
+  "p-aps-lists-sll-reverse-groups": {
+   "title": "Reverse in groups of k",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "arrays-lists"
+  },
+  "p-aps-lists-dll-army": {
+   "title": "The army",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "arrays-lists"
+  },
+  "p-aps-lists-insert-averages": {
+   "title": "Insert the averages",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "arrays-lists"
+  },
+  "p-aps-lists-dll-palindrome": {
+   "title": "Palindrome list",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "arrays-lists"
+  },
+  "p-aps-lists-sll-growing-skips": {
+   "title": "Keep 1, 2, 3, … and delete one",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "arrays-lists"
+  },
+  "p-aps-lists-dll-average-split": {
+   "title": "Split around the average",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "arrays-lists"
+  },
+  "p-aps-lists-dll-delete-sublists": {
+   "title": "Delete every occurrence of a sublist",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "arrays-lists"
+  },
+  "p-aps-cx-range-sums": {
+   "title": "Range sums",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "complexity"
+  },
+  "p-aps-cx-equal-pairs": {
+   "title": "Pairs of equal elements",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "complexity"
+  },
+  "p-aps-cx-max-subarray": {
+   "title": "Maximum subarray sum",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "complexity"
+  },
+  "p-aps-cx-longest-window": {
+   "title": "Longest affordable window",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "complexity"
+  },
+  "p-aps-cx-close-pairs": {
+   "title": "Close pairs",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "complexity"
+  },
+  "p-aps-cx-most-frequent": {
+   "title": "Most frequent value",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "complexity"
+  },
+  "p-aps-cx-two-sum": {
+   "title": "Pairs with a given sum",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "complexity"
+  },
+  "p-aps-cx-subarrays-sum-k": {
+   "title": "Subarrays with sum K",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "complexity"
+  },
+  "p-aps-cx-window-max": {
+   "title": "Maximum in every window",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "complexity"
+  },
+  "p-aps-cx-busy-moment": {
+   "title": "The busiest moment",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "complexity"
+  },
+  "p-aps-galg-dijkstra": {
+   "title": "Dijkstra",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-kruskal-forest": {
+   "title": "Kruskal's spanning forest",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-floyd": {
+   "title": "All pairs: Floyd–Warshall",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-islands": {
+   "title": "Islands",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-bellman-ford": {
+   "title": "Negative weights: Bellman–Ford",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-prim": {
+   "title": "Prim's minimum spanning tree",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-count-shortest": {
+   "title": "How many shortest routes",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-network-delay": {
+   "title": "Spreading the news",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-grid-cost": {
+   "title": "Cheapest way across the field",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-bottleneck": {
+   "title": "The widest route",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-union-find": {
+   "title": "Groups of friends",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-fewest-edges": {
+   "title": "Shortest, then fewest roads",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-mst-mandatory": {
+   "title": "Spanning tree with a required road",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-coupon": {
+   "title": "One free road",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-buses": {
+   "title": "Catching buses",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-nearest-hospital": {
+   "title": "The nearest hospital",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-k-stops": {
+   "title": "Cheapest flight with few stops",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-via-vertex": {
+   "title": "A detour through a town",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-galg-second-shortest": {
+   "title": "The second shortest route",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "graph-algorithms"
+  },
+  "p-aps-graph-degrees": {
+   "title": "Degrees",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-bfs": {
+   "title": "Breadth-first order",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-components": {
+   "title": "Connected components",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-maze": {
+   "title": "Out of the maze",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-bipartite": {
+   "title": "Two teams",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-matrix-to-lists": {
+   "title": "From a matrix to lists",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-dfs": {
+   "title": "Depth-first order",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-unweighted-paths": {
+   "title": "Fewest edges",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-paths-of-length": {
+   "title": "Paths of a given length",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-topological": {
+   "title": "Course prerequisites",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-tree-or-forest": {
+   "title": "Tree, forest or cycle?",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-knight": {
+   "title": "Knight moves",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-rotting": {
+   "title": "Spreading mould",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-scc": {
+   "title": "Strongly connected components",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-dag-paths": {
+   "title": "Paths in a DAG",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-sources-sinks": {
+   "title": "Sources and sinks",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-deadlock": {
+   "title": "Tasks that can't be finished",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-word-ladder": {
+   "title": "Word ladder",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-graph-articulation": {
+   "title": "Cut vertices and bridges",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "graphs"
+  },
+  "p-aps-hash-birthdays": {
+   "title": "Birthdays by month",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "hashing"
+  },
+  "p-aps-hash-repeated-indexes": {
+   "title": "Repeated indexes",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "hashing"
+  },
+  "p-aps-hash-obht-operations": {
+   "title": "Linear probing with deletions",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "hashing"
+  },
+  "p-aps-hash-anagram-groups": {
+   "title": "Groups of anagrams",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "hashing"
+  },
+  "p-aps-hash-balanced-subarray": {
+   "title": "Longest balanced part",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "hashing"
+  },
+  "p-aps-hash-best-offer": {
+   "title": "The best offer",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "hashing"
+  },
+  "p-aps-hash-cbht-table": {
+   "title": "Print the CBHT",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "hashing"
+  },
+  "p-aps-hash-first-unique": {
+   "title": "The first unique word",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "hashing"
+  },
+  "p-aps-hash-double-hashing": {
+   "title": "Double hashing",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "hashing"
+  },
+  "p-aps-hash-window-distinct": {
+   "title": "Different values in every window",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "hashing"
+  },
+  "p-aps-intro-min-max-sum": {
+   "title": "Minimum, maximum and sum",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "intro-to-java"
+  },
+  "p-aps-intro-above-average": {
+   "title": "Students above the average",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "intro-to-java"
+  },
+  "p-aps-intro-anagrams": {
+   "title": "Anagram queries",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "intro-to-java"
+  },
+  "p-aps-intro-rotate": {
+   "title": "Rotate an array",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "intro-to-java"
+  },
+  "p-aps-intro-spiral": {
+   "title": "Spiral order",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "intro-to-java"
+  },
+  "p-aps-intro-vowels": {
+   "title": "Vowels in each word",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "intro-to-java"
+  },
+  "p-aps-intro-matrix-rows": {
+   "title": "Matrix rows and columns",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "intro-to-java"
+  },
+  "p-aps-intro-ranking": {
+   "title": "Ranking students",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "intro-to-java"
+  },
+  "p-aps-intro-bank": {
+   "title": "Bank transactions",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "intro-to-java"
+  },
+  "p-aps-intro-rle": {
+   "title": "Run-length encoding",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "intro-to-java"
+  },
+  "p-aps-bst-build": {
+   "title": "Build a binary search tree",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-heap-build": {
+   "title": "Build a max-heap",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-heap-sort-trace": {
+   "title": "Heap sort, step by step",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-heap-emergency": {
+   "title": "Emergency room",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-bst-check": {
+   "title": "Is it a search tree?",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-bst-height": {
+   "title": "Height, minimum and maximum",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-bst-delete": {
+   "title": "Deleting from a binary search tree",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-bst-floor-ceiling": {
+   "title": "Floor and ceiling",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-heap-running-median": {
+   "title": "Running median",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-bst-avl": {
+   "title": "AVL insertions",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-bst-range": {
+   "title": "Keys in a range",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-heap-merge-lists": {
+   "title": "Merging sorted lists",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-heap-top-k-words": {
+   "title": "The most frequent words",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-heap-meeting-rooms": {
+   "title": "Assigning meeting rooms",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-bst-kth": {
+   "title": "The k-th smallest key",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-bst-from-preorder": {
+   "title": "Search tree from its preorder",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-bst-largest-subtree": {
+   "title": "The largest search subtree",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "search-trees"
+  },
+  "p-aps-sort-bubble-trace": {
+   "title": "Bubble sort, pass by pass",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "sorting"
+  },
+  "p-aps-sort-selection-trace": {
+   "title": "Selection sort, step by step",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "sorting"
+  },
+  "p-aps-sort-merge-intervals": {
+   "title": "Merge the reservations",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "sorting"
+  },
+  "p-aps-sort-largest-number": {
+   "title": "The largest number",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "sorting"
+  },
+  "p-aps-sort-radix-trace": {
+   "title": "Radix sort, digit by digit",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "sorting"
+  },
+  "p-aps-sort-insertion-trace": {
+   "title": "Insertion sort, step by step",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "sorting"
+  },
+  "p-aps-sort-by-frequency": {
+   "title": "Sort by frequency",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "sorting"
+  },
+  "p-aps-sort-min-swaps": {
+   "title": "Fewest swaps to sort",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "sorting"
+  },
+  "p-aps-sort-quicksort-trace": {
+   "title": "Quick sort as in the lectures",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "sorting"
+  },
+  "p-aps-sort-merge-trace": {
+   "title": "Merge sort, merge by merge",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "sorting"
+  },
+  "p-aps-sq-brackets": {
+   "title": "Correct brackets",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "stacks-queues"
+  },
+  "p-aps-sq-student-service": {
+   "title": "Student service",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "stacks-queues"
+  },
+  "p-aps-sq-book-pile": {
+   "title": "The pile of books",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "stacks-queues"
+  },
+  "p-aps-sq-sortable-queue": {
+   "title": "Sorting through a stack",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "stacks-queues"
+  },
+  "p-aps-sq-poisonous-plants": {
+   "title": "Poisonous plants",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "stacks-queues"
+  },
+  "p-aps-sq-infix-to-postfix": {
+   "title": "Infix to postfix",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "stacks-queues"
+  },
+  "p-aps-sq-postfix": {
+   "title": "Evaluate a postfix expression",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "stacks-queues"
+  },
+  "p-aps-sq-duplicate-brackets": {
+   "title": "Duplicate brackets",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "stacks-queues"
+  },
+  "p-aps-sq-proctors": {
+   "title": "Proctors for the midterms",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "stacks-queues"
+  },
+  "p-aps-sq-exam-terms": {
+   "title": "Exam terms",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "stacks-queues"
+  },
+  "p-aps-sq-histogram": {
+   "title": "Largest rectangle in a histogram",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "stacks-queues"
+  },
+  "p-aps-tech-two-queens": {
+   "title": "Two peaceful queens",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-fast-power": {
+   "title": "Fast power",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-binomial": {
+   "title": "Binomial coefficients",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-min-squares": {
+   "title": "Subtracting squares",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-closest-pair": {
+   "title": "Closest pair of points",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-lcs": {
+   "title": "Longest common subsequence",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-atm-change": {
+   "title": "Change from the ATM",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-fractional-knapsack": {
+   "title": "Fractional knapsack",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-grid-path": {
+   "title": "Best path through a field",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-inversions": {
+   "title": "Counting inversions",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-knapsack": {
+   "title": "0/1 knapsack",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-triple-sum": {
+   "title": "Three numbers with a given sum",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-count-occurrences": {
+   "title": "Counting with binary search",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-coin-change": {
+   "title": "Coins: fewest and number of ways",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-n-queens": {
+   "title": "N queens",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-matrix-chain": {
+   "title": "Multiplying a chain of matrices",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-activities": {
+   "title": "Activity selection",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-ropes": {
+   "title": "Joining ropes",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-edit-distance": {
+   "title": "Edit distance",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-lis": {
+   "title": "Longest increasing subsequence",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tech-subset-sum": {
+   "title": "Subsets with a given sum",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "techniques"
+  },
+  "p-aps-tree-print": {
+   "title": "Print a tree",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-traversals": {
+   "title": "Three traversals",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-folder-sizes": {
+   "title": "Folder sizes",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-path-to-root": {
+   "title": "Path from the root",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-zigzag": {
+   "title": "Zigzag levels",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-leaves-children": {
+   "title": "Leaves and the busiest node",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-levels": {
+   "title": "Nodes on each level",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-node-kinds": {
+   "title": "Leaves, inside nodes and full nodes",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-lca": {
+   "title": "Nearest common ancestor",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-rebuild": {
+   "title": "Rebuild from two traversals",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-height-sum": {
+   "title": "Height, sum and maximum",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-diameter": {
+   "title": "Diameter of a binary tree",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-symmetric": {
+   "title": "Symmetric trees",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-views": {
+   "title": "Views of a tree",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-mirror": {
+   "title": "Mirror image",
+   "difficulty": "easy",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-path-sums": {
+   "title": "Root-to-leaf sums",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-depth-size": {
+   "title": "Depth and subtree size",
+   "difficulty": "medium",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-aps-tree-max-path": {
+   "title": "Maximum path sum",
+   "difficulty": "hard",
+   "course": "APS",
+   "topic": "trees"
+  },
+  "p-np-col-books": {
+   "title": "A collection of books",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "collections-comparators-np"
+  },
+  "p-np-col-f1": {
+   "title": "Formula 1 race",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "collections-comparators-np"
+  },
+  "p-np-col-unique-words": {
+   "title": "Sets of words",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "collections-comparators-np"
+  },
+  "p-np-col-students-order": {
+   "title": "Three orders of students",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "collections-comparators-np"
+  },
+  "p-np-col-cars": {
+   "title": "A collection of cars",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "collections-comparators-np"
+  },
+  "p-np-col-temperatures": {
+   "title": "Daily temperatures",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "collections-comparators-np"
+  },
+  "p-np-col-league": {
+   "title": "League table",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "collections-comparators-np"
+  },
+  "p-np-conc-counter": {
+   "title": "Thread-safe counters",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "concurrency-np"
+  },
+  "p-np-conc-executor": {
+   "title": "Tasks on a thread pool",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "concurrency-np"
+  },
+  "p-np-conc-bank": {
+   "title": "Concurrent transfers without deadlock",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "concurrency-np"
+  },
+  "p-np-conc-forkjoin-sort": {
+   "title": "Fork/Join merge sort",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "concurrency-np"
+  },
+  "p-np-conc-parallel-sum": {
+   "title": "Summing in parallel",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "concurrency-np"
+  },
+  "p-np-conc-completable": {
+   "title": "CompletableFuture pipelines",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "concurrency-np"
+  },
+  "p-np-conc-buffer": {
+   "title": "Producers and consumers",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "concurrency-np"
+  },
+  "p-np-conc-diffusion": {
+   "title": "Rounds with a CyclicBarrier",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "concurrency-np"
+  },
+  "p-np-dp-singleton": {
+   "title": "Singleton: an ID generator",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "design-patterns-np"
+  },
+  "p-np-dp-decorator": {
+   "title": "Decorator: coffee orders",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "design-patterns-np"
+  },
+  "p-np-dp-observer": {
+   "title": "Observer: stock prices",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "design-patterns-np"
+  },
+  "p-np-dp-command": {
+   "title": "Command: an editor with undo and redo",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "design-patterns-np"
+  },
+  "p-np-dp-builder": {
+   "title": "Builder: ordering pizza",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "design-patterns-np"
+  },
+  "p-np-dp-strategy": {
+   "title": "Strategy: discounts",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "design-patterns-np"
+  },
+  "p-np-dp-composite": {
+   "title": "Composite: a file system",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "design-patterns-np"
+  },
+  "p-np-dp-state": {
+   "title": "State: a vending machine",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "design-patterns-np"
+  },
+  "p-np-exc-age": {
+   "title": "Validating ages",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "exceptions-np"
+  },
+  "p-np-exc-transfers": {
+   "title": "Bank transfers with exceptions",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "exceptions-np"
+  },
+  "p-np-exc-config": {
+   "title": "Exception chaining",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "exceptions-np"
+  },
+  "p-np-exc-retry": {
+   "title": "Retrying operations",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "exceptions-np"
+  },
+  "p-np-exc-finally": {
+   "title": "try, catch and finally",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "exceptions-np"
+  },
+  "p-np-exc-records": {
+   "title": "Validating records",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "exceptions-np"
+  },
+  "p-np-exc-resources": {
+   "title": "try-with-resources",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "exceptions-np"
+  },
+  "p-np-gen-box": {
+   "title": "A generic box",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "generics-np"
+  },
+  "p-np-gen-priority-queue": {
+   "title": "A generic priority queue",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "generics-np"
+  },
+  "p-np-gen-execute": {
+   "title": "Execute and sort",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "generics-np"
+  },
+  "p-np-gen-ledger": {
+   "title": "A generic ledger",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "generics-np"
+  },
+  "p-np-gen-pair": {
+   "title": "A generic pair",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "generics-np"
+  },
+  "p-np-gen-stats": {
+   "title": "Statistics with bounded types",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "generics-np"
+  },
+  "p-np-gen-range": {
+   "title": "Generic ranges",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "generics-np"
+  },
+  "p-np-gen-lru": {
+   "title": "A generic LRU cache",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "generics-np"
+  },
+  "p-np-io-text-stats": {
+   "title": "Text statistics",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "io-np"
+  },
+  "p-np-io-sales-csv": {
+   "title": "A sales report from CSV",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "io-np"
+  },
+  "p-np-io-serialization": {
+   "title": "Serialization and transient fields",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "io-np"
+  },
+  "p-np-io-student-table": {
+   "title": "A table of students",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "io-np"
+  },
+  "p-np-io-reverse-lines": {
+   "title": "Lines in reverse",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "io-np"
+  },
+  "p-np-io-data-streams": {
+   "title": "Binary records with Data streams",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "io-np"
+  },
+  "p-np-io-log-filter": {
+   "title": "Filtering a log",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "io-np"
+  },
+  "p-np-io-hexdump": {
+   "title": "A hex dump",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "io-np"
+  },
+  "p-np-time-age": {
+   "title": "How old and when's the birthday",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "java-time-np"
+  },
+  "p-np-time-parse-format": {
+   "title": "Parsing and formatting dates",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "java-time-np"
+  },
+  "p-np-time-deadlines": {
+   "title": "Deadlines",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "java-time-np"
+  },
+  "p-np-time-zones": {
+   "title": "Flights across time zones",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "java-time-np"
+  },
+  "p-np-time-shifts-duration": {
+   "title": "Shift lengths",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "java-time-np"
+  },
+  "p-np-time-meetings": {
+   "title": "Overlapping meetings",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "java-time-np"
+  },
+  "p-np-time-working-days": {
+   "title": "Working days",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "java-time-np"
+  },
+  "p-np-time-night-pay": {
+   "title": "Night shifts",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "java-time-np"
+  },
+  "p-np-lam-operations": {
+   "title": "Operations as lambdas",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "lambdas-np"
+  },
+  "p-np-lam-course": {
+   "title": "Course and students",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "lambdas-np"
+  },
+  "p-np-lam-validators": {
+   "title": "Combining predicates",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "lambdas-np"
+  },
+  "p-np-lam-sort-spec": {
+   "title": "Sorting by a specification",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "lambdas-np"
+  },
+  "p-np-lam-builtin": {
+   "title": "Built-in functional interfaces",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "lambdas-np"
+  },
+  "p-np-lam-pipeline": {
+   "title": "Building a function pipeline",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "lambdas-np"
+  },
+  "p-np-lam-memo": {
+   "title": "A memoizing function",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "lambdas-np"
+  },
+  "p-np-map-word-count": {
+   "title": "Counting words",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "maps-np"
+  },
+  "p-np-map-healthy-meals": {
+   "title": "Healthy meals",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "maps-np"
+  },
+  "p-np-map-gradebook": {
+   "title": "A grade book",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "maps-np"
+  },
+  "p-np-map-payroll": {
+   "title": "Payroll system",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "maps-np"
+  },
+  "p-np-map-phonebook": {
+   "title": "A phone book",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "maps-np"
+  },
+  "p-np-map-airports": {
+   "title": "Airports and flights",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "maps-np"
+  },
+  "p-np-map-anagrams": {
+   "title": "Groups of anagrams",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "maps-np"
+  },
+  "p-np-map-warehouse": {
+   "title": "A warehouse by categories",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "maps-np"
+  },
+  "p-np-oop-bank": {
+   "title": "The bank and its accounts",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "oop-concepts-np"
+  },
+  "p-np-oop-calculator": {
+   "title": "A calculator with an exception",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "oop-concepts-np"
+  },
+  "p-np-oop-payroll": {
+   "title": "Payroll by level",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "oop-concepts-np"
+  },
+  "p-np-oop-library": {
+   "title": "Library loans",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "oop-concepts-np"
+  },
+  "p-np-oop-aliens": {
+   "title": "Aliens",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "oop-concepts-np"
+  },
+  "p-np-oop-shapes": {
+   "title": "Shapes on a canvas",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "oop-concepts-np"
+  },
+  "p-np-oop-plans": {
+   "title": "Mobile plans",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "oop-concepts-np"
+  },
+  "p-np-oop-parking": {
+   "title": "A parking garage",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "oop-concepts-np"
+  },
+  "p-np-st-numbers": {
+   "title": "Streams over numbers",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "streams-np"
+  },
+  "p-np-st-employees": {
+   "title": "Grouping employees",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "streams-np"
+  },
+  "p-np-st-courses": {
+   "title": "flatMap over students and courses",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "streams-np"
+  },
+  "p-np-st-sales": {
+   "title": "Sales analytics",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "streams-np"
+  },
+  "p-np-st-words": {
+   "title": "Collectors over words",
+   "difficulty": "easy",
+   "course": "NP",
+   "topic": "streams-np"
+  },
+  "p-np-st-transactions": {
+   "title": "Traders and transactions",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "streams-np"
+  },
+  "p-np-st-generators": {
+   "title": "Infinite streams",
+   "difficulty": "medium",
+   "course": "NP",
+   "topic": "streams-np"
+  },
+  "p-np-st-movies": {
+   "title": "Top movies per genre",
+   "difficulty": "hard",
+   "course": "NP",
+   "topic": "streams-np"
+  },
+  "p-oop-abs-shapes3d": {
+   "title": "3D shapes",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "abstract-classes-cpp"
+  },
+  "p-oop-abs-tickets": {
+   "title": "Tickets",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "abstract-classes-cpp"
+  },
+  "p-oop-abs-chess": {
+   "title": "Chess pieces",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "abstract-classes-cpp"
+  },
+  "p-oop-abs-media": {
+   "title": "Playlists inside playlists",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "abstract-classes-cpp"
+  },
+  "p-oop-abs-regions": {
+   "title": "Which regions contain a point",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "abstract-classes-cpp"
+  },
+  "p-oop-abs-beverages": {
+   "title": "Coffee shop",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "abstract-classes-cpp"
+  },
+  "p-oop-abs-quiz": {
+   "title": "Grading a quiz",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "abstract-classes-cpp"
+  },
+  "p-oop-abs-promotions": {
+   "title": "Best promotion",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "abstract-classes-cpp"
+  },
+  "p-oop-abs-filters": {
+   "title": "Composable filters",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "abstract-classes-cpp"
+  },
+  "p-oop-abs-scheduler": {
+   "title": "A task scheduler",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "abstract-classes-cpp"
+  },
+  "p-oop-class-triangle": {
+   "title": "Triangle",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "classes-cpp"
+  },
+  "p-oop-class-email": {
+   "title": "Sending e-mails",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "classes-cpp"
+  },
+  "p-oop-class-circles": {
+   "title": "Points in circles",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "classes-cpp"
+  },
+  "p-oop-class-clock": {
+   "title": "A clock",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "classes-cpp"
+  },
+  "p-oop-class-fraction-calc": {
+   "title": "Fraction calculator",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "classes-cpp"
+  },
+  "p-oop-class-employees": {
+   "title": "Employees by salary",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "classes-cpp"
+  },
+  "p-oop-class-accounts": {
+   "title": "Bank accounts",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "classes-cpp"
+  },
+  "p-oop-class-stack": {
+   "title": "A stack class",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "classes-cpp"
+  },
+  "p-oop-class-bignumber": {
+   "title": "Big numbers",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "classes-cpp"
+  },
+  "p-oop-comp-rematch": {
+   "title": "Rematch",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "composition-cpp"
+  },
+  "p-oop-comp-addresses": {
+   "title": "Who lives where",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "composition-cpp"
+  },
+  "p-oop-comp-playlist": {
+   "title": "Playlist",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "composition-cpp"
+  },
+  "p-oop-comp-garage": {
+   "title": "Garage",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "composition-cpp"
+  },
+  "p-oop-comp-calendar": {
+   "title": "Calendar conflicts",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "composition-cpp"
+  },
+  "p-oop-comp-company": {
+   "title": "The company",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "composition-cpp"
+  },
+  "p-oop-comp-course": {
+   "title": "Course results",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "composition-cpp"
+  },
+  "p-oop-comp-orders": {
+   "title": "Orders",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "composition-cpp"
+  },
+  "p-oop-comp-league": {
+   "title": "League table",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "composition-cpp"
+  },
+  "p-oop-comp-library": {
+   "title": "Library loans",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "composition-cpp"
+  },
+  "p-oop-dyn-array": {
+   "title": "A growing array",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "dynamic-allocation-cpp"
+  },
+  "p-oop-dyn-class-students": {
+   "title": "A class of students",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "dynamic-allocation-cpp"
+  },
+  "p-oop-dyn-stack": {
+   "title": "A growing stack",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "dynamic-allocation-cpp"
+  },
+  "p-oop-dyn-polynomial": {
+   "title": "Polynomial with a dynamic array",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "dynamic-allocation-cpp"
+  },
+  "p-oop-dyn-inventory": {
+   "title": "Independent copies",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "dynamic-allocation-cpp"
+  },
+  "p-oop-dyn-string": {
+   "title": "My own string",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "dynamic-allocation-cpp"
+  },
+  "p-oop-dyn-matrix": {
+   "title": "A dynamic matrix",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "dynamic-allocation-cpp"
+  },
+  "p-oop-dyn-phonebook": {
+   "title": "Phone book",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "dynamic-allocation-cpp"
+  },
+  "p-oop-dyn-text-editor": {
+   "title": "A line editor",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "dynamic-allocation-cpp"
+  },
+  "p-oop-exc-bank": {
+   "title": "Bank exceptions",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "exceptions-and-files-cpp"
+  },
+  "p-oop-exc-calculator": {
+   "title": "A safe calculator",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "exceptions-and-files-cpp"
+  },
+  "p-oop-exc-lines": {
+   "title": "Line statistics",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "exceptions-and-files-cpp"
+  },
+  "p-oop-exc-safe-array": {
+   "title": "A safe array",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "exceptions-and-files-cpp"
+  },
+  "p-oop-exc-log": {
+   "title": "Log analyser",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "exceptions-and-files-cpp"
+  },
+  "p-oop-exc-vowels": {
+   "title": "Rows with many vowels",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "exceptions-and-files-cpp"
+  },
+  "p-oop-exc-prices": {
+   "title": "Shop prices in three currencies",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "exceptions-and-files-cpp"
+  },
+  "p-oop-exc-csv": {
+   "title": "Reading a CSV file",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "exceptions-and-files-cpp"
+  },
+  "p-oop-exc-interpreter": {
+   "title": "A tiny interpreter",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "exceptions-and-files-cpp"
+  },
+  "p-oop-exc-transactions": {
+   "title": "Transactions with rollback",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "exceptions-and-files-cpp"
+  },
+  "p-oop-tech-static-students": {
+   "title": "Student ids",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "helpful-techniques-cpp"
+  },
+  "p-oop-tech-friend-distance": {
+   "title": "The closest pair",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "helpful-techniques-cpp"
+  },
+  "p-oop-tech-static-interest": {
+   "title": "One interest rate for all",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "helpful-techniques-cpp"
+  },
+  "p-oop-tech-this-chaining": {
+   "title": "Chained calls",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "helpful-techniques-cpp"
+  },
+  "p-oop-tech-static-records": {
+   "title": "Records across all products",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "helpful-techniques-cpp"
+  },
+  "p-oop-tech-object-counter": {
+   "title": "Counting objects",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "helpful-techniques-cpp"
+  },
+  "p-oop-tech-library-friend": {
+   "title": "Checking out a book",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "helpful-techniques-cpp"
+  },
+  "p-oop-tech-ticket-copies": {
+   "title": "Tickets and their copies",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "helpful-techniques-cpp"
+  },
+  "p-oop-tech-friend-class": {
+   "title": "Matrix times vector",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "helpful-techniques-cpp"
+  },
+  "p-oop-tech-document-versions": {
+   "title": "Document versions",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "helpful-techniques-cpp"
+  },
+  "p-oop-inh-tennis": {
+   "title": "Tennis players",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "inheritance-cpp"
+  },
+  "p-oop-inh-people": {
+   "title": "Students and teachers",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "inheritance-cpp"
+  },
+  "p-oop-inh-tolls": {
+   "title": "Toll booth",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "inheritance-cpp"
+  },
+  "p-oop-inh-discounts": {
+   "title": "Products on sale",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "inheritance-cpp"
+  },
+  "p-oop-inh-bank-months": {
+   "title": "Savings and checking",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "inheritance-cpp"
+  },
+  "p-oop-inh-accounts": {
+   "title": "Debit and credit",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "inheritance-cpp"
+  },
+  "p-oop-inh-square": {
+   "title": "Rectangles and squares",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "inheritance-cpp"
+  },
+  "p-oop-inh-manager": {
+   "title": "Managers and their teams",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "inheritance-cpp"
+  },
+  "p-oop-inh-construction-order": {
+   "title": "Who is built first",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "inheritance-cpp"
+  },
+  "p-oop-inh-exams": {
+   "title": "Exams and online exams",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "inheritance-cpp"
+  },
+  "p-oop-mi-discount": {
+   "title": "Discounted products",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "multiple-inheritance-cpp"
+  },
+  "p-oop-mi-professor": {
+   "title": "Professors",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "multiple-inheritance-cpp"
+  },
+  "p-oop-mi-jetcar": {
+   "title": "JetCar and virtual inheritance",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "multiple-inheritance-cpp"
+  },
+  "p-oop-mi-interfaces": {
+   "title": "Interfaces on a canvas",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "multiple-inheritance-cpp"
+  },
+  "p-oop-mi-premium-account": {
+   "title": "Premium accounts",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "multiple-inheritance-cpp"
+  },
+  "p-oop-mi-printer": {
+   "title": "Multifunction device",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "multiple-inheritance-cpp"
+  },
+  "p-oop-mi-amphibian": {
+   "title": "Amphibious vehicles",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "multiple-inheritance-cpp"
+  },
+  "p-oop-mi-assistant": {
+   "title": "Teaching assistants",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "multiple-inheritance-cpp"
+  },
+  "p-oop-mi-smarthome": {
+   "title": "Smart home energy",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "multiple-inheritance-cpp"
+  },
+  "p-oop-op-complex": {
+   "title": "Complex operators",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "operator-overloading-cpp"
+  },
+  "p-oop-op-time": {
+   "title": "Time operators",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "operator-overloading-cpp"
+  },
+  "p-oop-op-vector3": {
+   "title": "3D vectors",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "operator-overloading-cpp"
+  },
+  "p-oop-op-matrix-power": {
+   "title": "Fibonacci by matrices",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "operator-overloading-cpp"
+  },
+  "p-oop-op-intset": {
+   "title": "A set of integers",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "operator-overloading-cpp"
+  },
+  "p-oop-op-fraction": {
+   "title": "Fraction operators",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "operator-overloading-cpp"
+  },
+  "p-oop-op-money": {
+   "title": "Money",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "operator-overloading-cpp"
+  },
+  "p-oop-op-polynomial": {
+   "title": "Polynomial operators",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "operator-overloading-cpp"
+  },
+  "p-oop-op-date": {
+   "title": "Calendar dates",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "operator-overloading-cpp"
+  },
+  "p-oop-op-bigint": {
+   "title": "Big factorials",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "operator-overloading-cpp"
+  },
+  "p-oop-poly-hotel": {
+   "title": "Hotel reservations",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "polymorphism-cpp"
+  },
+  "p-oop-poly-shapes": {
+   "title": "Areas of shapes",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "polymorphism-cpp"
+  },
+  "p-oop-poly-payroll": {
+   "title": "Payroll",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "polymorphism-cpp"
+  },
+  "p-oop-poly-notifications": {
+   "title": "Notifications",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "polymorphism-cpp"
+  },
+  "p-oop-poly-expressions": {
+   "title": "Expression trees",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "polymorphism-cpp"
+  },
+  "p-oop-poly-animals": {
+   "title": "A farm",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "polymorphism-cpp"
+  },
+  "p-oop-poly-groups": {
+   "title": "Social network groups",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "polymorphism-cpp"
+  },
+  "p-oop-poly-rentals": {
+   "title": "Vehicle rental",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "polymorphism-cpp"
+  },
+  "p-oop-poly-battle": {
+   "title": "Arena",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "polymorphism-cpp"
+  },
+  "p-oop-poly-bank": {
+   "title": "Month end at the bank",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "polymorphism-cpp"
+  },
+  "p-oop-struct-dates": {
+   "title": "Difference between dates",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "structures-in-cpp"
+  },
+  "p-oop-struct-complex": {
+   "title": "Complex numbers",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "structures-in-cpp"
+  },
+  "p-oop-struct-countries": {
+   "title": "Countries and capitals",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "structures-in-cpp"
+  },
+  "p-oop-struct-rectangles": {
+   "title": "Points in rectangles",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "structures-in-cpp"
+  },
+  "p-oop-struct-polynomials": {
+   "title": "Adding and multiplying polynomials",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "structures-in-cpp"
+  },
+  "p-oop-struct-vectors": {
+   "title": "Products of vectors",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "structures-in-cpp"
+  },
+  "p-oop-struct-students": {
+   "title": "Students by points",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "structures-in-cpp"
+  },
+  "p-oop-struct-playlist": {
+   "title": "Playlist length",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "structures-in-cpp"
+  },
+  "p-oop-struct-fractions": {
+   "title": "Sum of fractions",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "structures-in-cpp"
+  },
+  "p-oop-struct-matrices": {
+   "title": "Multiplying matrices",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "structures-in-cpp"
+  },
+  "p-oop-tpl-swap-max": {
+   "title": "Generic swap and max",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "templates-and-vectors-cpp"
+  },
+  "p-oop-tpl-complex": {
+   "title": "Complex numbers of any type",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "templates-and-vectors-cpp"
+  },
+  "p-oop-tpl-stack": {
+   "title": "A generic stack at work",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "templates-and-vectors-cpp"
+  },
+  "p-oop-tpl-matrix": {
+   "title": "A generic matrix",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "templates-and-vectors-cpp"
+  },
+  "p-oop-tpl-functional": {
+   "title": "Filter, map and reduce",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "templates-and-vectors-cpp"
+  },
+  "p-oop-tpl-pair": {
+   "title": "A generic pair",
+   "difficulty": "easy",
+   "course": "OOP",
+   "topic": "templates-and-vectors-cpp"
+  },
+  "p-oop-tpl-array": {
+   "title": "A generic array with exceptions",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "templates-and-vectors-cpp"
+  },
+  "p-oop-tpl-class-vector": {
+   "title": "A class with a vector of students",
+   "difficulty": "medium",
+   "course": "OOP",
+   "topic": "templates-and-vectors-cpp"
+  },
+  "p-oop-tpl-sorted-list": {
+   "title": "A sorted list template",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "templates-and-vectors-cpp"
+  },
+  "p-oop-tpl-priority-queue": {
+   "title": "A generic priority queue",
+   "difficulty": "hard",
+   "course": "OOP",
+   "topic": "templates-and-vectors-cpp"
+  },
+  "p-sp-alg-swap-min-max": {
+   "title": "Swap the minimum and the maximum",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "array-algorithms-cpp"
+  },
+  "p-sp-alg-mirror-sum": {
+   "title": "Adding the mirror element",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "array-algorithms-cpp"
+  },
+  "p-sp-alg-selection": {
+   "title": "Selection sort, descending",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "array-algorithms-cpp"
+  },
+  "p-sp-alg-merge": {
+   "title": "Merging sorted arrays",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "array-algorithms-cpp"
+  },
+  "p-sp-alg-longest-run": {
+   "title": "The longest increasing run",
+   "difficulty": "hard",
+   "course": "SP",
+   "topic": "array-algorithms-cpp"
+  },
+  "p-sp-alg-bubble": {
+   "title": "Bubble sort",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "array-algorithms-cpp"
+  },
+  "p-sp-alg-searches": {
+   "title": "Linear and binary search",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "array-algorithms-cpp"
+  },
+  "p-sp-alg-insert-sorted": {
+   "title": "Inserting into a sorted array",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "array-algorithms-cpp"
+  },
+  "p-sp-alg-frequency": {
+   "title": "How often each value appears",
+   "difficulty": "hard",
+   "course": "SP",
+   "topic": "array-algorithms-cpp"
+  },
+  "p-sp-alg-partition": {
+   "title": "Negatives to the front",
+   "difficulty": "hard",
+   "course": "SP",
+   "topic": "array-algorithms-cpp"
+  },
+  "p-sp-arr-equal": {
+   "title": "Are the arrays equal",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "arrays-matrices-cpp"
+  },
+  "p-sp-arr-dot": {
+   "title": "Scalar product",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "arrays-matrices-cpp"
+  },
+  "p-sp-arr-rotate": {
+   "title": "Rotate to the right",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "arrays-matrices-cpp"
+  },
+  "p-sp-mat-rows-cols": {
+   "title": "Columns minus rows",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "arrays-matrices-cpp"
+  },
+  "p-sp-mat-symmetric": {
+   "title": "Symmetric matrices",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "arrays-matrices-cpp"
+  },
+  "p-sp-arr-even-odd": {
+   "title": "Even and odd elements",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "arrays-matrices-cpp"
+  },
+  "p-sp-arr-monotonic": {
+   "title": "Increasing or decreasing",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "arrays-matrices-cpp"
+  },
+  "p-sp-arr-unique": {
+   "title": "Remove repeated values",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "arrays-matrices-cpp"
+  },
+  "p-sp-mat-diagonal": {
+   "title": "Replace the diagonal",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "arrays-matrices-cpp"
+  },
+  "p-sp-mat-x-shapes": {
+   "title": "Counting X shapes",
+   "difficulty": "hard",
+   "course": "SP",
+   "topic": "arrays-matrices-cpp"
+  },
+  "p-sp-str-count-char": {
+   "title": "Counting a character",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "c-strings-cpp"
+  },
+  "p-sp-str-substring": {
+   "title": "A piece of a word",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "c-strings-cpp"
+  },
+  "p-sp-str-palindrome": {
+   "title": "Palindrome sentences",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "c-strings-cpp"
+  },
+  "p-sp-str-caesar": {
+   "title": "Caesar cipher",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "c-strings-cpp"
+  },
+  "p-sp-str-word-stats": {
+   "title": "Words of a sentence",
+   "difficulty": "hard",
+   "course": "SP",
+   "topic": "c-strings-cpp"
+  },
+  "p-sp-str-stats": {
+   "title": "Counting characters",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "c-strings-cpp"
+  },
+  "p-sp-str-find-all": {
+   "title": "Finding a word in a text",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "c-strings-cpp"
+  },
+  "p-sp-str-password": {
+   "title": "Checking passwords",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "c-strings-cpp"
+  },
+  "p-sp-str-swap-case": {
+   "title": "Cleaning up a string",
+   "difficulty": "hard",
+   "course": "SP",
+   "topic": "c-strings-cpp"
+  },
+  "p-sp-ctrl-quadrant": {
+   "title": "Quadrant of a point",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "control-structures-sp"
+  },
+  "p-sp-ctrl-leap": {
+   "title": "Leap years",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "control-structures-sp"
+  },
+  "p-sp-ctrl-triangle": {
+   "title": "What kind of triangle",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "control-structures-sp"
+  },
+  "p-sp-ctrl-palindromes": {
+   "title": "Palindromes in a range",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "control-structures-sp"
+  },
+  "p-sp-ctrl-best-pair": {
+   "title": "The best neighbouring pair",
+   "difficulty": "hard",
+   "course": "SP",
+   "topic": "control-structures-sp"
+  },
+  "p-sp-ctrl-grade": {
+   "title": "Points to a grade",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "control-structures-sp"
+  },
+  "p-sp-ctrl-calculator": {
+   "title": "A small calculator",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "control-structures-sp"
+  },
+  "p-sp-ctrl-remainders": {
+   "title": "Remainders by 3",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "control-structures-sp"
+  },
+  "p-sp-ctrl-decreasing-digits": {
+   "title": "Strictly decreasing digits",
+   "difficulty": "hard",
+   "course": "SP",
+   "topic": "control-structures-sp"
+  },
+  "p-sp-fun-primes": {
+   "title": "Prime numbers",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "functions-cpp"
+  },
+  "p-sp-fun-circle": {
+   "title": "Circle functions",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "functions-cpp"
+  },
+  "p-sp-fun-twin-primes": {
+   "title": "Twin primes",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "functions-cpp"
+  },
+  "p-sp-fun-perfect": {
+   "title": "Perfect and abundant numbers",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "functions-cpp"
+  },
+  "p-sp-fun-prime-digit-sum": {
+   "title": "Primes with a prime digit sum",
+   "difficulty": "hard",
+   "course": "SP",
+   "topic": "functions-cpp"
+  },
+  "p-sp-fun-digits": {
+   "title": "Digit functions",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "functions-cpp"
+  },
+  "p-sp-fun-next-prime": {
+   "title": "The nearest larger prime",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "functions-cpp"
+  },
+  "p-sp-fun-gcd-lcm": {
+   "title": "GCD and LCM",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "functions-cpp"
+  },
+  "p-sp-fun-split-divisible": {
+   "title": "Divisible by its halves",
+   "difficulty": "hard",
+   "course": "SP",
+   "topic": "functions-cpp"
+  },
+  "p-sp-fun-armstrong": {
+   "title": "Armstrong numbers",
+   "difficulty": "hard",
+   "course": "SP",
+   "topic": "functions-cpp"
+  },
+  "p-sp-intro-arithmetic": {
+   "title": "Five operations",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "intro-to-cpp"
+  },
+  "p-sp-intro-vat": {
+   "title": "Price with VAT",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "intro-to-cpp"
+  },
+  "p-sp-intro-date": {
+   "title": "A date as one number",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "intro-to-cpp"
+  },
+  "p-sp-intro-seconds": {
+   "title": "Seconds to a clock",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "intro-to-cpp"
+  },
+  "p-sp-intro-time-diff": {
+   "title": "Time between two moments",
+   "difficulty": "hard",
+   "course": "SP",
+   "topic": "intro-to-cpp"
+  },
+  "p-sp-intro-circle": {
+   "title": "Circle",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "intro-to-cpp"
+  },
+  "p-sp-intro-digits": {
+   "title": "Digits of a three-digit number",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "intro-to-cpp"
+  },
+  "p-sp-intro-installments": {
+   "title": "Paying in installments",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "intro-to-cpp"
+  },
+  "p-sp-intro-letters": {
+   "title": "Upper and lower case",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "intro-to-cpp"
+  },
+  "p-sp-intro-swap-digits": {
+   "title": "Swap the first and last digit",
+   "difficulty": "hard",
+   "course": "SP",
+   "topic": "intro-to-cpp"
+  },
+  "p-sp-rec-count": {
+   "title": "Counting down and up",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "recursion-cpp"
+  },
+  "p-sp-rec-array": {
+   "title": "Sum and maximum of an array",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "recursion-cpp"
+  },
+  "p-sp-rec-count8": {
+   "title": "Counting eights",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "recursion-cpp"
+  },
+  "p-sp-rec-base": {
+   "title": "Writing a number in another base",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "recursion-cpp"
+  },
+  "p-sp-rec-subset-sum": {
+   "title": "Choosing numbers for a sum",
+   "difficulty": "hard",
+   "course": "SP",
+   "topic": "recursion-cpp"
+  },
+  "p-sp-rec-digits": {
+   "title": "Digits, recursively",
+   "difficulty": "easy",
+   "course": "SP",
+   "topic": "recursion-cpp"
+  },
+  "p-sp-rec-gcd": {
+   "title": "GCD and LCM of an array",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "recursion-cpp"
+  },
+  "p-sp-rec-sequence": {
+   "title": "A recursive sequence",
+   "difficulty": "medium",
+   "course": "SP",
+   "topic": "recursion-cpp"
+  },
+  "p-sp-rec-hanoi": {
+   "title": "Towers of Hanoi",
+   "difficulty": "hard",
+   "course": "SP",
+   "topic": "recursion-cpp"
+  },
+  "p-sp-rec-permutations": {
+   "title": "All orderings",
+   "difficulty": "hard",
+   "course": "SP",
+   "topic": "recursion-cpp"
+  }
+ }
+}

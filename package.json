@@ -1,0 +1,28 @@
+{
+  "name": "seishub-materials",
+  "private": true,
+  "type": "module",
+  "description": "Course notes of SeisHub, served at materials.seishub.dev",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "check": "tsx scripts/check.ts",
+    "check:online": "tsx scripts/check.ts --online",
+    "check:java": "tsx scripts/check-java.ts",
+    "build": "npm run check && vitepress build docs",
+    "preview": "vitepress preview docs",
+    "update-links": "tsx scripts/update-links.ts"
+  },
+  "devDependencies": {
+    "@fontsource-variable/geist": "^5.3.1",
+    "@fontsource-variable/geist-mono": "^5.3.1",
+    "@types/markdown-it": "^14.2.0",
+    "@types/node": "^26.6.12",
+    "katex": "^0.19.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitepress": "^1.6.4"
+  }
+}

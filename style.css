@@ -1,0 +1,149 @@
+/* SeisHub's look: its colours (src/tailwind.css, the default blue theme), Geist, 8 px corners, cards with a border. */
+:root {
+    --sh-background: oklch(0.97 0.005 250);
+    --sh-foreground: oklch(0.2 0.02 250);
+    --sh-card: oklch(1 0 0);
+    --sh-primary: oklch(0.5 0.15 250);
+    --sh-muted: oklch(0.94 0.005 250);
+    --sh-muted-foreground: oklch(0.48 0.02 250);
+    --sh-border: oklch(0.88 0.01 250);
+    --sh-sidebar: oklch(0.98 0.005 250);
+    --sh-success: oklch(0.48 0.14 145);
+    --sh-warning: oklch(0.75 0.15 75);
+    --sh-warning-text: oklch(0.5 0.12 65);
+    --sh-destructive: oklch(0.55 0.2 25);
+
+    --vp-font-family-base: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+    --vp-font-family-mono: "Geist Mono Variable", ui-monospace, Menlo, Consolas, monospace;
+    --vp-layout-max-width: 1360px;
+}
+.dark {
+    --sh-background: oklch(0.15 0.02 250);
+    --sh-foreground: oklch(0.95 0 0);
+    --sh-card: oklch(0.2 0.02 250);
+    --sh-primary: oklch(0.6 0.15 250);
+    --sh-muted: oklch(0.28 0.02 250);
+    --sh-muted-foreground: oklch(0.7 0.02 250);
+    --sh-border: oklch(0.32 0.02 250);
+    --sh-sidebar: oklch(0.18 0.02 250);
+    --sh-success: oklch(0.72 0.16 145);
+    --sh-warning-text: oklch(0.8 0.14 75);
+    --sh-destructive: oklch(0.7 0.17 25);
+}
+
+:root, .dark {
+    --vp-c-bg: var(--sh-background);
+    --vp-c-bg-alt: var(--sh-sidebar);
+    --vp-c-bg-elv: var(--sh-card);
+    --vp-c-bg-soft: var(--sh-card);
+    --vp-c-text-1: var(--sh-foreground);
+    --vp-c-text-2: var(--sh-muted-foreground);
+    --vp-c-text-3: var(--sh-muted-foreground);
+    --vp-c-divider: var(--sh-border);
+    --vp-c-gutter: var(--sh-border);
+    --vp-c-border: var(--sh-border);
+    --vp-c-default-soft: var(--sh-muted);
+    --vp-c-brand-1: var(--sh-primary);
+    --vp-c-brand-2: var(--sh-primary);
+    --vp-c-brand-3: var(--sh-primary);
+    --vp-c-brand-soft: color-mix(in oklab, var(--sh-primary) 14%, transparent);
+    --vp-code-block-bg: var(--sh-card);
+    --vp-code-bg: var(--sh-muted);
+    --vp-code-color: var(--sh-foreground);
+    --vp-nav-bg-color: var(--sh-sidebar);
+    --vp-sidebar-bg-color: var(--sh-sidebar);
+    --vp-local-nav-bg-color: var(--sh-sidebar);
+    --vp-custom-block-tip-bg: color-mix(in oklab, var(--sh-primary) 9%, var(--sh-card));
+    --vp-custom-block-tip-code-bg: var(--sh-muted);
+    --vp-custom-block-warning-bg: color-mix(in oklab, var(--sh-warning) 14%, var(--sh-card));
+    --vp-custom-block-warning-code-bg: var(--sh-muted);
+    --vp-custom-block-details-bg: var(--sh-card);
+    --vp-custom-block-details-code-bg: var(--sh-muted);
+}
+.dark { --vp-c-brand-1: oklch(0.72 0.13 250); }
+
+/* --- the frame --- */
+.VPNavBar.VPNavBar { background-color: var(--sh-sidebar); border-bottom: 1px solid var(--sh-border); }
+.VPNavBar .divider, .VPNavBar .curtain { display: none; }
+.VPNavBar.has-sidebar .content-body { background: transparent !important; }
+.VPNavBarTitle .title { border-bottom: 0 !important; font-weight: 600; }
+.VPNavBarTitle .logo { height: 32px; margin-right: 12px; }
+@media (min-width: 960px) { .VPSidebar { border-right: 1px solid var(--sh-border); } }
+.VPSidebarItem.level-0 .text { font-weight: 600; }
+.VPFooter { background: transparent !important; }
+
+/* --- text --- */
+.vp-doc h1 { font-weight: 700; letter-spacing: -0.02em; }
+.vp-doc h2 { border-top: 0; margin-top: 40px; padding-top: 0; font-weight: 600; letter-spacing: -0.01em; }
+.vp-doc li { line-height: 28px; }
+.vp-doc a { text-underline-offset: 3px; }
+.vp-doc div[class*="language-"] { border: 1px solid var(--sh-border); border-radius: 8px; }
+.vp-doc .custom-block { border: 1px solid var(--sh-border); border-radius: 8px; }
+.vp-doc .custom-block.tip { border-left: 4px solid var(--sh-primary); }
+.vp-doc .custom-block.warning { border-left: 4px solid var(--sh-warning); }
+.vp-doc .custom-block summary { cursor: pointer; }
+.vp-doc table { border-radius: 8px; }
+.vp-doc tr, .vp-doc tr:nth-child(2n) { background: var(--sh-card); }
+.vp-doc th { background: var(--sh-muted); color: var(--sh-foreground); text-align: left; }
+.vp-doc th, .vp-doc td { padding: 7px 14px; }
+@media (max-width: 639px) {
+    .vp-doc div[class*="language-"] { border-radius: 0; border-inline: 0; }
+    .vp-doc th, .vp-doc td { padding: 6px 10px; font-size: 14px; }
+}
+
+/* --- math: long formulas scroll inside their own box, the page never does --- */
+.katex { font-size: 1.08em; }
+.math-display { display: block; overflow-x: auto; overflow-y: hidden; padding: 2px 0; margin: 16px 0; }
+.math-display .katex-display { margin: 0; padding: 4px 0; }
+.math-display .katex-display > .katex { white-space: nowrap; }
+.keep { white-space: nowrap; }
+.katex-error { white-space: normal; }
+
+/* --- drawings (```tree, ```ntree, ```graph) --- */
+.vp-doc .drawing { margin: 20px 0; padding: 16px; background: var(--sh-card); border: 1px solid var(--sh-border); border-radius: 8px; text-align: center; overflow-x: auto; }
+.drawing svg { display: inline-block; max-width: 100%; height: auto; }
+.drawing figcaption { margin-top: 10px; color: var(--sh-muted-foreground); font-size: 14px; line-height: 1.5; }
+.drawing line { stroke: var(--sh-muted-foreground); stroke-width: 1.5; }
+.drawing polygon { fill: var(--sh-muted-foreground); }
+.drawing line.marked { stroke: var(--sh-primary); stroke-width: 3.5; }
+.drawing polygon.marked { fill: var(--sh-primary); }
+.drawing .node rect { fill: var(--sh-background); stroke: var(--sh-muted-foreground); stroke-width: 1.5; }
+.drawing .node.marked rect { fill: color-mix(in oklab, var(--sh-primary) 22%, var(--sh-card)); stroke: var(--sh-primary); stroke-width: 2.5; }
+.drawing text { fill: var(--sh-foreground); font: 600 14px var(--vp-font-family-base); text-anchor: middle; dominant-baseline: central; }
+.drawing text.weight { font-size: 13px; paint-order: stroke; stroke: var(--sh-card); stroke-width: 7px; stroke-linejoin: round; }
+.drawing text.weight.marked { fill: var(--vp-c-brand-1); }
+.picture-todo { display: block; padding: 16px; border: 2px dashed var(--sh-warning); border-radius: 8px; color: var(--sh-warning-text); }
+
+/* --- course cards and lists --- */
+.button { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid var(--sh-border); border-radius: 6px; background: var(--sh-background); color: var(--sh-foreground); font-size: 14px; font-weight: 500; white-space: nowrap; }
+.button:hover { background: var(--sh-muted); }
+.print-button { margin-bottom: 20px; }
+.muted { color: var(--sh-muted-foreground); font-size: 15px; line-height: 1.6; }
+.muted a { color: var(--vp-c-brand-1); text-decoration: underline; text-underline-offset: 3px; }
+
+.home-page { max-width: 960px; margin: 0 auto; padding: 48px 24px 32px; }
+.home-page h1 { font-size: 32px; line-height: 1.2; font-weight: 700; letter-spacing: -0.02em; text-wrap: balance; }
+.home-page .lead { margin: 10px 0 32px; max-width: 60ch; color: var(--sh-muted-foreground); line-height: 1.6; }
+.home-page .course { margin-bottom: 20px; padding: 20px 24px; background: var(--sh-card); border: 1px solid var(--sh-border); border-left: 4px solid var(--course); border-radius: 8px; }
+.home-page .course header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.home-page .course h2 { font-size: 20px; font-weight: 600; line-height: 1.35; }
+.home-page .course h2 a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.course-id { color: var(--course); font-size: 13px; font-weight: 600; }
+.dark .course-id { color: color-mix(in oklab, var(--course) 60%, white); }
+.home-page .topic-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 0 24px; margin: 12px 0 0; }
+.home-page .topic-links a { display: block; padding: 8px 0; color: var(--vp-c-brand-1); font-weight: 500; }
+.home-page .topic-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.home-page .course .muted { margin-top: 10px; }
+
+.course-topics { margin-top: 24px; }
+.course-topics h2 { margin: 32px 0 12px; }
+.course-topics .topic { display: block; margin-bottom: 8px; padding: 12px 16px; background: var(--sh-card); border: 1px solid var(--sh-border); border-radius: 8px; color: var(--sh-foreground); text-decoration: none; }
+.course-topics a.topic:hover { border-color: var(--sh-primary); }
+.course-topics .topic strong { font-weight: 600; }
+.course-topics .topic > span { display: block; color: var(--sh-muted-foreground); font-size: 14px; }
+.course-topics .topic.planned { background: transparent; border-style: dashed; }
+.course-topics .topic ul { margin: 4px 0 0; font-size: 15px; }
+
+/* --- the cheat sheet on the screen: a sheet of paper's worth in two columns --- */
+.cheat-sheet .vp-doc h2 { margin-top: 28px; font-size: 19px; }
+.cheat-sheet .vp-doc h3 { font-size: 16px; margin-top: 18px; }
