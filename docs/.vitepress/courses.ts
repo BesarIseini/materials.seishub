@@ -6,12 +6,6 @@ import {quizUrl, seishub} from "./links";
 export const REPO = "https://github.com/BesarIseini/materials.seishub";
 export const docsDir = fileURLToPath(new URL("..", import.meta.url));
 
-/**
- * The site with the course files (slides, past exams), a separate project. Fill in `link` and it appears in the
- * top menu, on the home page and on the course pages. While it's empty, nothing is shown.
- */
-export const fileArchive = {text: "Course files", link: ""};
-
 export interface Topic {
     /** The page: docs/<course>/<file>.md */
     file: string;
@@ -31,6 +25,8 @@ export interface Course {
     color: string;
     /** The heading of the code part, and the languages of its code and output blocks. */
     code: {heading: string; lang: string};
+    /** It has files on /files (put there with tools/publish_materials.py), so the course page links them. */
+    files?: boolean;
     /** Not on the site yet. */
     hidden?: boolean;
     groups: {title: string; topics: Topic[]}[];
@@ -46,6 +42,7 @@ export const courses: Course[] = [
         seishub: "M3",
         color: "#9333ea",
         code: {heading: "In R", lang: "r"},
+        files: true,
         groups: [
             {
                 title: "First midterm",
@@ -155,6 +152,7 @@ export function sidebar() {
                 items: [
                     {text: "Overview", link: `/${course.id}/`},
                     ...(isWritten(course, "cheat-sheet") ? [{text: "Cheat sheet (A4)", link: `/${course.id}/cheat-sheet`}] : []),
+                    ...(course.files ? [{text: "Files", link: `/files#${course.id}`}] : []),
                 ],
             },
             ...groups,
@@ -171,6 +169,7 @@ export function overview() {
         short: course.short,
         color: course.color,
         cheatSheet: isWritten(course, "cheat-sheet"),
+        files: !!course.files,
         groups: course.groups.map(g => ({
             title: g.title,
             topics: g.topics.map(t => {

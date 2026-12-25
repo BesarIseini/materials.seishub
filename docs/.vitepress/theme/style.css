@@ -126,6 +126,7 @@
 .home-page .lead { margin: 10px 0 32px; max-width: 60ch; color: var(--sh-muted-foreground); line-height: 1.6; }
 .home-page .course { margin-bottom: 20px; padding: 20px 24px; background: var(--sh-card); border: 1px solid var(--sh-border); border-left: 4px solid var(--course); border-radius: 8px; }
 .home-page .course header { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.course-buttons { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
 .home-page .course h2 { font-size: 20px; font-weight: 600; line-height: 1.35; }
 .home-page .course h2 a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .course-id { color: var(--course); font-size: 13px; font-weight: 600; }

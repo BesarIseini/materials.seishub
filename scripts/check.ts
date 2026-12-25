@@ -20,7 +20,7 @@ for (const page of pages) {
         report("error", page, 1, `the page can't be read: ${page.failed}`);
         continue;
     }
-    if (page.kind !== "home") checkParts(page);
+    if (page.kind !== "home" && page.kind !== "files") checkParts(page);
     checkText(page);
 }
 for (const course of visibleCourses) {

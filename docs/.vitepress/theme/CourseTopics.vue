@@ -6,13 +6,15 @@ import type {CourseOverview} from "../courses";
 
 const {theme, page} = useData();
 const course = computed<CourseOverview | undefined>(() => theme.value.courses.find((c: CourseOverview) => page.value.relativePath === `${c.id}/index.md`));
-const archive = computed(() => theme.value.fileArchive);
 </script>
 
 <template>
     <div v-if="course" class="vp-doc course-topics" :style="{'--course': course.color}">
         <a v-if="course.cheatSheet" class="topic" :href="withBase(`/${course.id}/cheat-sheet`)">
             <strong>Cheat sheet</strong><span>The formulas and rules on paper: A4, ready to print</span>
+        </a>
+        <a v-if="course.files" class="topic" :href="withBase(`/files#${course.id}`)">
+            <strong>Files</strong><span>Slides, past exams and books, to open or download</span>
         </a>
         <section v-for="g in course.groups" :key="g.title">
             <h2>{{ g.title }}</h2>
@@ -27,6 +29,5 @@ const archive = computed(() => theme.value.fileArchive);
                 </div>
             </template>
         </section>
-        <p v-if="archive.link" class="muted">Looking for slides or past exams? They're on <a :href="archive.link">{{ archive.text }}</a>.</p>
     </div>
 </template>

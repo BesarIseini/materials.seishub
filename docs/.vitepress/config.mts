@@ -1,10 +1,8 @@
 import {writeFile} from "node:fs/promises";
 import {join} from "node:path";
 import {defineConfig} from "vitepress";
-import {fileArchive, overview, REPO, sidebar, visibleCourses} from "./courses";
+import {overview, REPO, sidebar, visibleCourses} from "./courses";
 import {markdown} from "./markdown";
-
-const archive = fileArchive.link ? [{text: fileArchive.text, link: fileArchive.link}] : [];
 
 // materials.seishub.dev. Served from the domain's root (public/CNAME), so no `base` is needed.
 export default defineConfig({
@@ -38,14 +36,13 @@ export default defineConfig({
         siteTitle: "SeisHub Materials",
         nav: [
             ...visibleCourses.map(c => ({text: c.short, link: `/${c.id}/`, activeMatch: `^/${c.id}/`})),
-            ...archive,
+            {text: "Files", link: "/files"},
             {text: "Docs", link: "https://docs.seishub.dev"},
             {text: "seishub.dev", link: "https://seishub.dev"},
         ],
         sidebar: sidebar(),
         // Read by the home page and the course pages (theme/).
         courses: overview(),
-        fileArchive,
         repo: REPO,
 
         socialLinks: [{icon: "github", link: REPO}],

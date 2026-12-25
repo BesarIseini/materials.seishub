@@ -1,6 +1,6 @@
 # SeisHub Materials
 
-The course notes of [SeisHub](https://seishub.dev), served at **https://materials.seishub.dev**: one page per topic, each ending with links to its quizzes and code problems. Explanations only, no course files.
+The course notes of [SeisHub](https://seishub.dev), served at **https://materials.seishub.dev**: one page per topic, each ending with links to its quizzes and code problems. The course files (slides, past exams, books) are at [/files](https://materials.seishub.dev/files); they're in Cloudflare R2, not in this repo.
 
 Built with [VitePress](https://vitepress.dev), like the [docs](https://github.com/BesarIseini/docs.seishub).
 
@@ -54,6 +54,20 @@ B: 1,0
 ```
 ````
 
+## Course files
+
+`/files` shows the list to everyone; opening and downloading needs a SeisHub login. The list and the links come from SeisHub's API (`/materials`), the files straight from the private R2 bucket `seishub-materials`.
+
+To publish a folder, on a PC with Python and [rclone](https://rclone.org) (remote `r2`, with a key that may write):
+
+```bash
+python tools/publish_materials.py "C:\path\to\folder" m3 "Mathematics 3"
+```
+
+The title is only needed the first time, `--dry-run` only shows what would change. Run it again after every change: it uploads what's new, removes online what you removed from the folder (it asks first), and makes the zips of the changed folders again. Folders that start with `_` or end with `(other course)` stay private. A new course also needs `files: true` in `courses.ts`.
+
+To work on the page with another API: `VITE_API=http://localhost:8787 npm run dev`.
+
 ## What the check stops
 
 `npm run build` and every pull request fail on: a dead link or `#heading`, a quiz or code problem that isn't on SeisHub, a formula KaTeX can't read, a `$` without its pair, TeX outside `$…$`, HTML, a broken drawing, a missing picture file, and page parts that are missing, empty, twice or in the wrong order. Before publishing, `npm run check:online` also asks other websites if the linked pages exist; only a clear "not found" stops it.
@@ -66,8 +80,7 @@ npm run update-links -- ../Quizzes
 
 ## Settings in `docs/.vitepress/courses.ts`
 
-- **`fileArchive.link`**: the site with the course files. Empty now; once it's filled in, the link appears in the menu, on the home page and on the course pages.
-- **`courses`**: the courses, their topics and the order in the sidebar. Computer Networks is prepared with `hidden: true`; remove that line when its pages come.
+- **`courses`**: the courses, their topics and the order in the sidebar. Computer Networks is prepared with `hidden: true`; remove that line when its pages come. `files: true` adds the link to the course's files.
 
 ## Publishing
 

@@ -19,7 +19,7 @@ export interface Token {
 export interface Page {
     /** Relative to docs/, with forward slashes. */
     path: string;
-    kind: "home" | "course" | "cheat-sheet" | "topic";
+    kind: "home" | "files" | "course" | "cheat-sheet" | "topic";
     course?: Course;
     front: Record<string, unknown>;
     tokens: Token[];
@@ -40,7 +40,7 @@ export async function readPages(): Promise<Page[]> {
         const source = quoteFrontmatter(readFileSync(join(docsDir, path), "utf8"));
         const [dir, name] = path.includes("/") ? [path.split("/")[0], path.split("/").at(-1)!] : ["", path];
         const course = courses.find(c => c.id === dir);
-        const kind = path === "index.md" ? "home" : name === "index.md" ? "course" : name === "cheat-sheet.md" ? "cheat-sheet" : "topic";
+        const kind = path === "index.md" ? "home" : path === "files.md" ? "files" : name === "index.md" ? "course" : name === "cheat-sheet.md" ? "cheat-sheet" : "topic";
         const front = source.match(/^﻿?---\r?\n[\s\S]*?\r?\n---[ \t]*(\r?\n|$)/)?.[0] ?? "";
         const offset = front ? front.replace(/\n$/, "").split("\n").length : 0;
         const page: Page = {path, kind, course, front: {}, tokens: [], line: map => map + offset + 1};
