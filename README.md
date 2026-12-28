@@ -19,7 +19,7 @@ npm run preview      # serve the built site
 
 Put the file in its course's folder: `docs/m3/samples-clt.md`, `docs/aps/hashing.md`. That's all if the topic is listed in `docs/.vitepress/courses.ts`; it appears in the sidebar, on the home page and on the course page (restart `npm run dev` to see it there). A topic that isn't listed goes under "More".
 
-`cheat-sheet.md` in a course's folder is its cheat sheet. It prints in two columns on A4. Look at the print preview: it should be one page, two at most.
+`cheat-sheet.md` in a course's folder is its cheat sheet. It prints in two columns on A4. Look at the print preview: it should be one page, two at most. With the headings `## First midterm` and `## Second midterm`, each midterm gets its own page.
 
 **From ChatGPT:** copy the `m3` folder of its zip over `docs/m3`, then run `npm run check`. If it finds something, send ChatGPT the lines it prints. The `checks*.R` files stay in `docs/m3`; they aren't pages. The template and the checklist for notes from students are in `templates/`.
 

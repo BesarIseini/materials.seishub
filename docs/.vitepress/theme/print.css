@@ -34,6 +34,9 @@
     .cheat-sheet .vp-doc { font-size: 9pt; line-height: 1.33; }
     .cheat-sheet .vp-doc h1 { column-span: all; font-size: 14pt; margin: 0 0 4pt; }
     .cheat-sheet .vp-doc h2 { font-size: 10.5pt; line-height: 1.25; margin: 7pt 0 2pt; padding-bottom: 1.5pt; border-bottom: 1px solid var(--sh-border); }
+    /* A sheet for two midterms: each gets its own page. */
+    .cheat-sheet .vp-doc h2:is([id^="first-midterm"], [id^="second-midterm"]) { column-span: all; margin-top: 0; font-size: 12pt; }
+    .cheat-sheet .vp-doc h2[id^="second-midterm"] { break-before: page; }
     .cheat-sheet .vp-doc h1 + h2, .cheat-sheet .vp-doc h1 + p + h2 { margin-top: 0; }
     .cheat-sheet .vp-doc h3 { font-size: 9pt; line-height: 1.3; margin: 4pt 0 1pt; }
     .cheat-sheet .vp-doc p, .cheat-sheet .vp-doc li { line-height: 1.32; margin: 1.5pt 0; }
