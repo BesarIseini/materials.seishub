@@ -18,6 +18,7 @@
 .files-search, .files-box input, .files-box textarea { width: 100%; min-height: 40px; padding: 8px 12px; border: 1px solid var(--sh-border); border-radius: 6px; background: var(--sh-card); color: var(--sh-foreground); font: 400 16px/1.4 var(--vp-font-family-base); }
 .files-search { flex: 1 1 260px; width: auto; min-width: 0; }
 .files-page ::placeholder { color: var(--sh-muted-foreground); opacity: 1; }
+.files-group { font-weight: 600; margin: 24px 0 10px; padding: 0; border: 0; font-size: 18px; line-height: 1.4; }
 .files-crumbs { display: flex; flex-wrap: wrap; gap: 2px 8px; margin: 0 0 12px; font-size: 15px; line-height: 1.6; color: var(--sh-muted-foreground); }
 .files-crumbs a { color: var(--vp-c-brand-1); }
 .files-crumbs a:hover { text-decoration: underline; text-underline-offset: 3px; }

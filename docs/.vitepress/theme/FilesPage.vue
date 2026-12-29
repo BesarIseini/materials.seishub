@@ -3,14 +3,17 @@
 import {computed, nextTick, onMounted, onUnmounted, ref, shallowRef, watch} from "vue";
 import {useData, withBase} from "vitepress";
 import {
-    ApiError, countText, dateText, explain, findFiles, getCourse, getCourses, getLink, isLoggedIn, listFolder, loginProblems, loginUrl, nameOf, placeHash,
-    previewKind, readHash, report, sizeText, typeOf, type CourseFiles, type CourseInfo, type FileItem,
+    ApiError, countText, dateText, explain, findFiles, getCourse, getCourses, getLink, getMe, groupCourses, listFolder, loginProblems, loginUrl, nameOf, placeHash,
+    previewKind, readHash, report, sizeText, typeOf, type CourseFiles, type CourseInfo, type FileItem, type Me, type University,
 } from "./files";
 
 const SHOWN = 200;
 const {theme, frontmatter} = useData();
 
 const courses = shallowRef<CourseInfo[] | null>(null);
+const universities = shallowRef<University[]>([]);
+const me = shallowRef<Me | null>(null);
+const groups = computed(() => groupCourses(courses.value ?? [], universities.value, me.value));
 // Shallow: the lists are long, and never changed in place.
 const course = shallowRef<CourseFiles | null>(null);
 const wanted = ref("");
@@ -64,7 +67,9 @@ async function load(): Promise<void> {
     loading.value = true;
     problem.value = "";
     try {
-        courses.value = await getCourses();
+        const all = await getCourses();
+        universities.value = all.universities ?? [];
+        courses.value = all.courses;
     } catch (e) {
         problem.value = explain(e);
     }
@@ -89,7 +94,10 @@ onMounted(() => {
     }
     addEventListener("hashchange", moved);
     void load();
-    void isLoggedIn().then(yes => (loggedIn.value = yes));
+    void getMe().then(user => {
+        loggedIn.value = user === null ? null : !!user;
+        me.value = user || null;
+    });
 });
 onUnmounted(() => removeEventListener("hashchange", moved));
 const login = () => location.assign(loginUrl());
@@ -218,14 +226,17 @@ watch(loggedIn, yes => yes && loginBox.value?.close());
 
         <template v-else-if="!course">
             <p v-if="wanted" class="muted">There are no files for this course yet. These have some:</p>
+            <template v-for="g in groups" :key="g.id">
+            <h2 v-if="g.name" class="files-group">{{ g.name }}</h2>
             <ul class="files-list">
-                <li v-for="c in courses" :key="c.id">
+                <li v-for="c in g.courses" :key="c.id">
                     <a class="open" :href="withBase('/files') + placeHash(c.id)">
                         <svg class="folder" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4.6l2 2.5h8.4A1.5 1.5 0 0 1 21 9v8.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.500z"/></svg>
                         <span class="text"><strong>{{ c.title }}</strong><small>{{ countText(c.files) }}, {{ sizeText(c.size) }}</small></span>
                     </a>
                 </li>
             </ul>
+            </template>
         </template>
 
         <template v-else>

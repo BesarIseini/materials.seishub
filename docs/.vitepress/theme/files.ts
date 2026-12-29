@@ -3,10 +3,14 @@
 
 const API: string = (import.meta as any).env?.VITE_API ?? "https://api.seishub.dev";
 
-export interface CourseInfo {id: string; title: string; files: number; size: number; updated: string}
+export interface CourseInfo {id: string; title: string; files: number; size: number; updated: string; universities?: string[]}
+export interface University {id: string; name: Record<string, string>; allowOthers: boolean}
 export interface CourseFiles {id: string; title: string; updated: string; files: [path: string, size: number][]; zips: {folder: string; size: number}[]}
 export interface FileItem {path: string; name: string; size: number}
 export interface FolderItem {path: string; name: string; files: number; size: number}
+
+export interface Me {universities?: string[]; chosenUniversities?: string[] | null}
+export interface Group {id: string; name: string; courses: CourseInfo[]}
 
 export class ApiError extends Error {
     constructor(readonly code: string, readonly status: number) {
@@ -26,9 +30,10 @@ async function call<T>(path: string, init?: RequestInit): Promise<T> {
     return body as T;
 }
 
-export const getCourses = () => call<{courses: CourseInfo[]}>("/materials").then(r => r.courses);
+export const getCourses = () => call<{courses: CourseInfo[]; universities?: University[]}>("/materials");
 export const getCourse = (id: string) => call<CourseFiles>(`/materials/${encodeURIComponent(id)}`);
-export const isLoggedIn = () => call("/me").then(() => true, (e: ApiError) => (e.status === 401 ? false : null));
+/** The account: false when not logged in, null when that can't be told. */
+export const getMe = () => call<{user: Me}>("/me").then(r => r.user, (e: ApiError) => (e.status === 401 ? false as const : null));
 export const loginUrl = () => `${API}/auth/login?returnTo=${encodeURIComponent(location.href)}`;
 
 export function getLink(course: string, what: {path: string; view?: boolean} | {zip: string}): Promise<string> {
@@ -53,11 +58,30 @@ export function explain(error: unknown): string {
 /** What SeisHub adds to the address after a login that didn't work. */
 export const loginProblems: Record<string, string> = {
     cancelled: "You cancelled the login.",
-    not_member: "Your Discord account isn't in the FINKI server yet. Join it, then log in again.",
-    not_verified: "You're in the FINKI server but not verified yet. Verify there, then log in again.",
+    not_member: "Login is only for members of a Discord server connected to SeisHub. Join your faculty's server, then log in again.",
+    not_verified: "Verify yourself in your faculty's Discord server first, then log in again.",
     unavailable: "Logging in isn't possible right now. Try again in a few minutes.",
     error: "The login didn't work. Try again.",
 };
+
+const FIRST = "finki";
+/**
+ * The courses by university: the ones the person sees on SeisHub first, then the others. A shared course is listed once,
+ * under the first of its universities. One group without a name while only one university has files.
+ */
+export function groupCourses(courses: CourseInfo[], universities: University[], me: Me | null): Group[] {
+    const own = me?.chosenUniversities ?? (me?.universities?.length ? me.universities : [FIRST]);
+    const order = [...universities.filter(u => own.includes(u.id)), ...universities.filter(u => !own.includes(u.id))];
+    const left = new Set(courses);
+    const groups: Group[] = [];
+    for (const u of order) {
+        const mine = [...left].filter(c => (c.universities ?? [FIRST]).includes(u.id));
+        for (const c of mine) left.delete(c);
+        if (mine.length) groups.push({id: u.id, name: u.name.en ?? u.id, courses: mine});
+    }
+    if (left.size) groups.push({id: "", name: "Other", courses: [...left]});
+    return groups.length > 1 ? groups : [{id: "", name: "", courses}];
+}
 
 const IMAGE = /\.(png|jpe?g|webp|gif)$/i;
 const FRAME = /\.(pdf|txt|r|csv|md|java|c|cpp|h|py|sql|sh)$/i;

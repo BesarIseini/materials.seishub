@@ -66,6 +66,8 @@ python tools/publish_materials.py "C:\path\to\folder" m3 "Mathematics 3"
 
 The title is only needed the first time, `--dry-run` only shows what would change. Run it again after every change: it uploads what's new, removes online what you removed from the folder (it asks first), and makes the zips of the changed folders again. Folders that start with `_` or end with `(other course)` stay private. A new course also needs `files: true` in `courses.ts`.
 
+The folder name (`m3`) is the course's id on SeisHub in lowercase. That's how `/files` knows its universities, which are set in SeisHub's admin panel under **Courses**: once a second university has files, the courses are grouped by university, with the visitor's own first. A course another university teaches differently has its own id there (e.g. `UNTAPS`), so its files go to `untaps`.
+
 To work on the page with another API: `VITE_API=http://localhost:8787 npm run dev`.
 
 ## What the check stops
